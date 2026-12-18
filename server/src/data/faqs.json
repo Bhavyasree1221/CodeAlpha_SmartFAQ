@@ -1,0 +1,2548 @@
+[
+  {
+    "id": "adm-01",
+    "category": "Admissions",
+    "question": "How do I apply for admission to the college?",
+    "variations": [
+      "What is the admission application process?",
+      "Steps to apply for college admission",
+      "How can a student register for new admission?",
+      "Where do I submit my admission form?"
+    ],
+    "keywords": ["apply", "admission", "application", "register", "form", "portal", "enrollment"],
+    "answer": "Sample campus policy: Prospective students can apply online through the Admissions Portal during the open intake window. Create an applicant account, complete the academic and personal profile, upload scanned transcripts and ID proof, pay the non-refundable application processing fee, and submit the form before the published deadline."
+  },
+  {
+    "id": "adm-02",
+    "category": "Admissions",
+    "question": "What documents are required during the admission process?",
+    "variations": [
+      "Which certificates do I need to submit for admission?",
+      "Checklist of documents for college admission",
+      "Paperwork needed for enrollment verification"
+    ],
+    "keywords": ["documents", "certificates", "transcripts", "marksheet", "id", "transfer", "migration", "verification"],
+    "answer": "Sample campus policy: Applicants typically need their high school or previous degree mark sheets, passing certificate, transfer or migration certificate, government-issued photo ID, passport-size photographs, and category or scholarship certificates if applicable. Original documents are verified during final enrollment."
+  },
+  {
+    "id": "adm-03",
+    "category": "Admissions",
+    "question": "When do college admissions open and close?",
+    "variations": [
+      "What are the admission dates and deadlines?",
+      "Last date to apply for admission",
+      "Admission schedule for the upcoming academic year"
+    ],
+    "keywords": ["dates", "deadlines", "schedule", "open", "close", "intake", "last date"],
+    "answer": "Sample campus policy: The primary undergraduate and postgraduate intake generally opens in April and closes in late June, with counseling and seat allotment rounds continuing into July. Exact dates vary by program and are posted on the official Admissions Calendar."
+  },
+  {
+    "id": "adm-04",
+    "category": "Admissions",
+    "question": "Is there an entrance exam for admission?",
+    "variations": [
+      "Do I have to take an entrance test to get admitted?",
+      "Are admissions merit-based or entrance-exam based?",
+      "Which entrance test scores are accepted?"
+    ],
+    "keywords": ["entrance", "exam", "test", "merit", "aptitude", "interview", "score"],
+    "answer": "Sample campus policy: Admission criteria depend on the chosen program. Engineering and postgraduate management tracks generally consider national or state entrance test scores alongside an institutional aptitude assessment, while several undergraduate arts and science programs admit candidates based on qualifying board merit."
+  },
+  {
+    "id": "adm-05",
+    "category": "Admissions",
+    "question": "How can I check my admission application status?",
+    "variations": [
+      "Track my college admission status",
+      "How do I know if my application is shortlisted or selected?",
+      "Check merit list and seat allotment"
+    ],
+    "keywords": ["status", "track", "shortlisted", "selected", "merit list", "allotment", "portal"],
+    "answer": "Sample campus policy: Log in to the Admissions Portal with your application reference number and registered email to view real-time status updates, document verification remarks, interview schedules, and provisional seat allotment letters."
+  },
+  {
+    "id": "adm-06",
+    "category": "Admissions",
+    "question": "Is there an application fee for submitting the admission form?",
+    "variations": [
+      "How much is the admission registration fee?",
+      "Do I need to pay an application fee to apply?",
+      "Admission form fee details"
+    ],
+    "keywords": ["application fee", "registration fee", "admission form", "pay", "non-refundable"],
+    "answer": "Sample campus policy: Yes, applicants pay a one-time non-refundable application processing fee online while submitting the admission form. Fee concessions may apply for eligible scholarship or reserved-category applicants as notified in the admissions brochure."
+  },
+  {
+    "id": "adm-07",
+    "category": "Admissions",
+    "question": "Can I apply for more than one course or branch in a single admission cycle?",
+    "variations": [
+      "Can I submit multiple program preferences during admission?",
+      "How do I select branch choices in the application form?",
+      "Applying to multiple departments at once"
+    ],
+    "keywords": ["multiple", "preferences", "choices", "branches", "programs", "admission cycle"],
+    "answer": "Sample campus policy: Applicants can rank up to three preferred programs or engineering branches within the same application window without creating duplicate profiles, and seats are allotted in order of preference and merit."
+  },
+  {
+    "id": "adm-08",
+    "category": "Admissions",
+    "question": "How does admission counseling and seat allotment work?",
+    "variations": [
+      "What happens after the merit list is released?",
+      "Explain the counseling rounds for seat confirmation",
+      "How do I freeze or upgrade my allotted seat?"
+    ],
+    "keywords": ["counseling", "counselling", "seat allotment", "merit list", "freeze", "upgrade"],
+    "answer": "Sample campus policy: Shortlisted candidates participate in online or in-person counseling rounds where seats are assigned by rank and preference. Students can either freeze their allotted seat by paying the confirmation deposit or opt for upward sliding in subsequent rounds."
+  },
+  {
+    "id": "adm-09",
+    "category": "Admissions",
+    "question": "Are lateral entry admissions offered for diploma holders?",
+    "variations": [
+      "Can polytechnic diploma students join directly in the second year?",
+      "Lateral entry admission rules for B.Tech",
+      "Direct second year engineering admission"
+    ],
+    "keywords": ["lateral entry", "diploma", "polytechnic", "second year", "direct"],
+    "answer": "Sample campus policy: Yes, eligible three-year engineering diploma holders may apply for lateral entry directly into the third semester (second year) of relevant B.Tech programs, subject to qualifying percentage and available seats."
+  },
+  {
+    "id": "adm-10",
+    "category": "Admissions",
+    "question": "Can students transfer from another college into a higher semester?",
+    "variations": [
+      "Is mid-program college transfer or migration accepted?",
+      "How do I transfer credits from another university?",
+      "Admission by migration in second year"
+    ],
+    "keywords": ["transfer", "migration", "another college", "credits", "noc"],
+    "answer": "Sample campus policy: Inter-institutional transfers are evaluated case by case for vacant seats at the beginning of an academic year, requiring a No Objection Certificate (NOC), official transcripts, and syllabus equivalence review by the Academic Council."
+  },
+  {
+    "id": "adm-11",
+    "category": "Admissions",
+    "question": "Is there an interview or group discussion for admission?",
+    "variations": [
+      "Do MBA or undergraduate programs require a personal interview?",
+      "Selection rounds after written entrance test",
+      "How to prepare for the admission interview?"
+    ],
+    "keywords": ["interview", "group discussion", "personal interview", "selection", "mba"],
+    "answer": "Sample campus policy: Management (MBA) and select honors or research programs conduct a short personal interview or group discussion round after shortlisting, focusing on academic readiness, communication clarity, and program motivation."
+  },
+  {
+    "id": "adm-12",
+    "category": "Admissions",
+    "question": "How do international or NRI students apply for admission?",
+    "variations": [
+      "Admission guidelines for foreign nationals and international applicants",
+      "Visa and equivalence requirements for international students",
+      "NRI quota admission process"
+    ],
+    "keywords": ["international", "foreign", "nri", "visa", "passport", "equivalence"],
+    "answer": "Sample campus policy: International and NRI applicants apply through the International Admissions Desk by submitting passport copies, academic transcripts with grade equivalence certificates, and proof of English proficiency where applicable. Confirmed applicants receive a provisional admission letter for student visa processing."
+  },
+  {
+    "id": "adm-13",
+    "category": "Admissions",
+    "question": "Can I edit my admission application after submitting it?",
+    "variations": [
+      "How to fix a mistake in my submitted admission form?",
+      "Application correction window details",
+      "Update uploaded documents on the admissions portal"
+    ],
+    "keywords": ["edit", "correction", "mistake", "update", "submitted", "form"],
+    "answer": "Sample campus policy: Minor profile corrections or missing document re-uploads can be made during the designated correction window on the Admissions Portal or by submitting a ticket with supporting proof to the Admissions Helpdesk."
+  },
+  {
+    "id": "crs-01",
+    "category": "Courses and Departments",
+    "question": "What undergraduate and postgraduate courses does the college offer?",
+    "variations": [
+      "What courses are available?",
+      "What courses does the college offer?",
+      "Do you offer MCA or MBA?",
+      "Which branches are offered?",
+      "List of degree programs and departments available",
+      "Which majors and specializations can I study?",
+      "Available courses at the college"
+    ],
+    "keywords": ["courses", "programs", "degrees", "departments", "branches", "majors", "specializations", "available", "offered", "btech", "mca", "mba", "bba", "bca"],
+    "answer": "Sample campus catalog: The college offers undergraduate programs (B.Tech in CSE, AI & Data Science, ECE, Mechanical; BCA; B.Sc; BBA; B.Com) and postgraduate programs (M.Tech, MCA, MBA, M.Sc) across Engineering, Computing, Management, Sciences, and Humanities."
+  },
+  {
+    "id": "crs-02",
+    "category": "Courses and Departments",
+    "question": "Where can I download the course syllabus and curriculum?",
+    "variations": [
+      "How do I view the semester-wise syllabus?",
+      "Course structure and credit distribution",
+      "Find curriculum PDF for my branch"
+    ],
+    "keywords": ["syllabus", "curriculum", "credits", "semester", "subjects", "pdf", "download"],
+    "answer": "Sample campus policy: Updated semester-wise syllabi, credit structures, and course outcomes for every department are published in the Academics section of the Student Portal and can be downloaded as PDFs by program and regulation year."
+  },
+  {
+    "id": "crs-03",
+    "category": "Courses and Departments",
+    "question": "Can I choose electives or change my minor specialization?",
+    "variations": [
+      "How do open electives and minors work?",
+      "Can students switch electives after registration?",
+      "Interdisciplinary minor courses available"
+    ],
+    "keywords": ["electives", "minor", "specialization", "switch", "add", "drop", "interdisciplinary"],
+    "answer": "Sample campus policy: Students can select open and professional electives from the third semester onward during the Course Registration window. An add/drop period of one week at the start of each semester allows switching electives subject to seat availability and advisor approval."
+  },
+  {
+    "id": "crs-04",
+    "category": "Courses and Departments",
+    "question": "Are industry certifications or internships included in the curriculum?",
+    "variations": [
+      "Does the syllabus include mandatory internships and project work?",
+      "Academic credits for internships and capstone projects",
+      "Skill development and lab courses"
+    ],
+    "keywords": ["internship", "certification", "capstone", "project", "practical", "credits", "training"],
+    "answer": "Sample campus policy: Yes, degree curricula include mandatory laboratory practicums, a summer internship or industry training component, and a final-year capstone project carrying academic credits evaluated by faculty and external industry reviewers."
+  },
+  {
+    "id": "crs-05",
+    "category": "Courses and Departments",
+    "question": "Is branch or course change allowed after the first year?",
+    "variations": [
+      "Can I change my engineering branch after semester 2?",
+      "Department transfer rules for second year",
+      "How to apply for stream change"
+    ],
+    "keywords": ["branch change", "transfer", "department", "first year", "cgpa", "stream"],
+    "answer": "Sample campus policy: Limited branch or program transfers may be permitted at the end of the first academic year based strictly on first-year CGPA merit, zero pending backlogs, and seat vacancies in the requested department."
+  },
+  {
+    "id": "crs-06",
+    "category": "Courses and Departments",
+    "question": "What engineering branches and specializations are offered?",
+    "variations": [
+      "Which engineering branches can students choose?",
+      "List of B.Tech departments on campus",
+      "Is AI and Data Science offered as a branch?"
+    ],
+    "keywords": ["engineering", "branches", "btech", "cse", "ece", "mechanical", "civil", "ai", "data science"],
+    "answer": "Sample campus catalog: Engineering tracks typically include Computer Science & Engineering, Artificial Intelligence & Data Science, Electronics & Communication Engineering, Electrical Engineering, Mechanical Engineering, and Civil Engineering."
+  },
+  {
+    "id": "crs-07",
+    "category": "Courses and Departments",
+    "question": "What is the duration of undergraduate and postgraduate degree programs?",
+    "variations": [
+      "How many years is B.Tech, BCA, BBA, MBA, or MCA?",
+      "Course duration and total semesters per degree",
+      "Length of degree programs"
+    ],
+    "keywords": ["duration", "years", "semesters", "btech", "bca", "bba", "mba", "mca"],
+    "answer": "Sample campus catalog: Standard B.Tech programs span 4 years (8 semesters), BCA, BBA, B.Sc, and B.Com programs span 3 years (6 semesters, or 4 years with an optional honors research year), and postgraduate M.Tech, MBA, MCA, and M.Sc programs span 2 years (4 semesters)."
+  },
+  {
+    "id": "crs-08",
+    "category": "Courses and Departments",
+    "question": "How does the credit system and course registration work?",
+    "variations": [
+      "How many credits are required to graduate?",
+      "Explain the Choice Based Credit System (CBCS)",
+      "Semester course registration process"
+    ],
+    "keywords": ["credits", "cbcs", "registration", "graduate", "core", "elective"],
+    "answer": "Sample campus policy: Academic programs follow a Choice Based Credit System (CBCS) where each theory and lab course carries assigned credits. Students register online before each semester begins and must earn the prescribed minimum total credits across core, elective, and project categories to graduate."
+  },
+  {
+    "id": "crs-09",
+    "category": "Courses and Departments",
+    "question": "Does the college offer honors or dual-specialization tracks?",
+    "variations": [
+      "Can I earn a B.Tech Honors degree with extra credits?",
+      "Dual specialization options in MBA and engineering",
+      "Minor degree programs alongside major"
+    ],
+    "keywords": ["honors", "dual", "specialization", "minor degree", "extra credits"],
+    "answer": "Sample campus policy: High-performing students may opt for an Honors degree or a cross-departmental Minor specialization by completing 18 to 20 additional credits in advanced electives or approved MOOC coursework."
+  },
+  {
+    "id": "crs-10",
+    "category": "Courses and Departments",
+    "question": "Are online courses like NPTEL or Coursera accepted for academic credit?",
+    "variations": [
+      "Can MOOC certifications count toward degree credits?",
+      "Credit transfer policy for NPTEL and SWAYAM courses",
+      "Online elective credit approval"
+    ],
+    "keywords": ["nptel", "swayam", "coursera", "mooc", "online courses", "credit transfer"],
+    "answer": "Sample campus policy: Approved SWAYAM/NPTEL and partner MOOC courses may be mapped for elective credit transfer up to the permitted credit limit per semester, provided the student obtains prior departmental approval and passes the proctored certification exam."
+  },
+  {
+    "id": "crs-11",
+    "category": "Courses and Departments",
+    "question": "What is the medium of instruction across all departments?",
+    "variations": [
+      "Are classes and exams conducted in English?",
+      "Language of instruction in college courses",
+      "Is English mandatory for assignments and lectures?"
+    ],
+    "keywords": ["medium", "instruction", "english", "language", "lectures", "teaching"],
+    "answer": "Sample campus policy: English is the standard medium of instruction, examination, and academic evaluation across all technical, management, and science departments, except for dedicated language electives."
+  },
+  {
+    "id": "crs-12",
+    "category": "Courses and Departments",
+    "question": "Are bridge courses offered for first-year students?",
+    "variations": [
+      "Orientation and foundational refresher modules before semester 1",
+      "Extra classes in coding or math for beginners",
+      "Induction program for new students"
+    ],
+    "keywords": ["bridge course", "induction", "orientation", "first year", "basics", "refresher"],
+    "answer": "Sample campus policy: Yes, incoming first-year students attend an induction week featuring foundational workshops in mathematics, programming logic, communication skills, and academic integrity before regular coursework begins."
+  },
+  {
+    "id": "crs-13",
+    "category": "Courses and Departments",
+    "question": "Does the college offer PhD or research programs?",
+    "variations": [
+      "Are doctoral degrees and research fellowships available?",
+      "Departments offering PhD admissions",
+      "Part-time and full-time research programs"
+    ],
+    "keywords": ["phd", "doctoral", "research", "fellowship", "thesis"],
+    "answer": "Sample campus catalog: Research departments offer full-time and part-time doctoral (PhD) tracks in Computer Science, Electronics, Mechanical Engineering, Applied Sciences, and Management, subject to research entrance qualification and faculty supervisor availability."
+  },
+  {
+    "id": "elg-01",
+    "category": "Eligibility",
+    "question": "What is the minimum percentage required for undergraduate admission?",
+    "variations": [
+      "Minimum marks needed to apply for UG courses",
+      "What percentage in 12th grade is required for eligibility?",
+      "Undergraduate eligibility criteria"
+    ],
+    "keywords": ["eligibility", "minimum", "percentage", "marks", "12th", "undergraduate", "ug", "criteria"],
+    "answer": "Sample campus policy: Candidates seeking undergraduate admission generally must have passed 10+2 (or an equivalent secondary examination) from a recognized board with at least 50% aggregate marks (45% for eligible reserved categories, subject to program-specific prerequisites)."
+  },
+  {
+    "id": "elg-02",
+    "category": "Eligibility",
+    "question": "What are the eligibility requirements for postgraduate programs?",
+    "variations": [
+      "Eligibility criteria for master's degrees and PG courses",
+      "Who can apply for M.Tech, MBA, or M.Sc?",
+      "Minimum CGPA required for postgraduate admission"
+    ],
+    "keywords": ["postgraduate", "pg", "masters", "bachelor", "degree", "cgpa", "mba", "mtech"],
+    "answer": "Sample campus policy: Postgraduate applicants typically require a recognized 3-year or 4-year bachelor's degree in a relevant discipline with a minimum of 50% to 55% aggregate marks (or equivalent CGPA), plus valid qualifying entrance test scores where specified."
+  },
+  {
+    "id": "elg-03",
+    "category": "Eligibility",
+    "question": "Can final-year students awaiting results apply?",
+    "variations": [
+      "Am I eligible if my final exam results are pending?",
+      "Provisional admission for awaiting results",
+      "Can appearing students apply before graduation results?"
+    ],
+    "keywords": ["final year", "awaiting", "pending", "results", "appearing", "provisional"],
+    "answer": "Sample campus policy: Yes, students appearing for their final qualifying examinations may apply on a provisional basis. Final confirmation of admission requires submitting the official passing certificate and final mark sheet before the university's verification cutoff."
+  },
+  {
+    "id": "elg-04",
+    "category": "Eligibility",
+    "question": "Are gap-year students eligible for admission?",
+    "variations": [
+      "Can I apply after taking a gap year?",
+      "Is there an age limit or penalty for gap years?",
+      "Gap certificate requirement for college admission"
+    ],
+    "keywords": ["gap year", "drop year", "age limit", "gap certificate", "break"],
+    "answer": "Sample campus policy: Gap-year applicants are eligible provided they meet the academic qualification and age norms of the target program. Applicants with an academic break of one or more years are usually asked to submit a signed gap affidavit during document verification."
+  },
+  {
+    "id": "elg-05",
+    "category": "Eligibility",
+    "question": "Is Mathematics mandatory for Computer Science and Engineering courses?",
+    "variations": [
+      "What is the eligibility for BTech CSE?",
+      "Subject requirements for B.Tech Computer Science and BCA",
+      "Can non-math students apply for computer science?",
+      "Prerequisites for engineering and IT degrees"
+    ],
+    "keywords": ["eligibility", "mathematics", "math", "physics", "computer science", "cse", "btech", "bca", "prerequisite", "subjects"],
+    "answer": "Sample campus policy: For B.Tech Computer Science and Engineering, Physics and Mathematics at the 10+2 level are mandatory core subjects. Some applied computing programs such as BCA may accept students from non-mathematics backgrounds who complete a bridge mathematics module in the first semester."
+  },
+  {
+    "id": "elg-06",
+    "category": "Eligibility",
+    "question": "What are the eligibility criteria for MBA admission?",
+    "variations": [
+      "Who can apply for the MBA program?",
+      "Can non-commerce graduates join MBA?",
+      "Minimum graduation marks and entrance score for MBA"
+    ],
+    "keywords": ["mba", "eligibility", "graduation", "management", "cat", "mat", "cmat"],
+    "answer": "Sample campus policy: Applicants from any recognized undergraduate discipline (Engineering, Commerce, Arts, or Science) with at least 50% aggregate marks and a valid management entrance score (such as CAT, MAT, XAT, CMAT, or the institutional test) are eligible to apply for MBA."
+  },
+  {
+    "id": "elg-07",
+    "category": "Eligibility",
+    "question": "What is the eligibility criteria for MCA admission?",
+    "variations": [
+      "Can B.Sc or B.Com graduates apply for MCA?",
+      "Subject prerequisites for Master of Computer Applications",
+      "Minimum percentage required for MCA"
+    ],
+    "keywords": ["mca", "eligibility", "bca", "computer applications", "mathematics", "bridge"],
+    "answer": "Sample campus policy: Candidates with a BCA, B.Sc (Computer Science/IT), or any bachelor's degree with Mathematics at 10+2 or graduation level and at least 50% aggregate marks are eligible for MCA. Non-computing graduates may complete an introductory bridge module."
+  },
+  {
+    "id": "elg-08",
+    "category": "Eligibility",
+    "question": "Is there an age limit for undergraduate or postgraduate admission?",
+    "variations": [
+      "Maximum and minimum age criteria to join college",
+      "Age restriction for B.Tech or degree admissions",
+      "Can mature learners apply for courses?"
+    ],
+    "keywords": ["age limit", "minimum age", "maximum age", "restriction", "eligibility"],
+    "answer": "Sample campus policy: Undergraduate applicants are generally expected to be at least 17 years old by December 31 of the admission year. There is typically no upper age limit for postgraduate programs unless governed by specific statutory entrance guidelines."
+  },
+  {
+    "id": "elg-09",
+    "category": "Eligibility",
+    "question": "Are open schooling or NIOS 12th certificates accepted for admission?",
+    "variations": [
+      "Is NIOS board valid for college eligibility?",
+      "Can distance or open-board students apply for B.Tech and BBA?",
+      "Recognized education boards list"
+    ],
+    "keywords": ["nios", "open schooling", "board", "recognized", "12th certificate"],
+    "answer": "Sample campus policy: Certificates issued by recognized national and state boards, including CBSE, ICSE, State Boards, IB, and NIOS (with required subject combinations such as Physics and Mathematics for engineering), are accepted for eligibility evaluation."
+  },
+  {
+    "id": "elg-10",
+    "category": "Eligibility",
+    "question": "Can students with a compartment or supplementary in 12th grade apply?",
+    "variations": [
+      "Am I eligible if I have a compartment exam pending?",
+      "Admission rules for students clearing supplementary exams",
+      "When must compartment results be submitted?"
+    ],
+    "keywords": ["compartment", "supplementary", "12th", "pending", "pass"],
+    "answer": "Sample campus policy: Candidates with a compartment in one subject must clear the supplementary examination and submit the revised pass mark sheet before the final enrollment verification cutoff; failing to pass all required subjects voids provisional admission."
+  },
+  {
+    "id": "elg-11",
+    "category": "Eligibility",
+    "question": "Are Commerce and Arts students eligible for BBA and B.Com programs?",
+    "variations": [
+      "Stream requirements for BBA and B.Com admission",
+      "Can science students apply for BBA?",
+      "Subject prerequisites for management and commerce degrees"
+    ],
+    "keywords": ["bba", "bcom", "commerce", "arts", "science", "stream", "eligibility"],
+    "answer": "Sample campus policy: Students from any 10+2 stream—Commerce, Science, or Humanities—meeting the minimum aggregate percentage are eligible for BBA. For B.Com (Honors), having Accountancy, Economics, or Mathematics at 10+2 is preferred."
+  },
+  {
+    "id": "elg-12",
+    "category": "Eligibility",
+    "question": "Are relaxation norms available for reserved categories in eligibility marks?",
+    "variations": [
+      "Minimum percentage relaxation for SC, ST, OBC, or PwD candidates",
+      "Category-wise eligibility criteria",
+      "Reservation policy for admission eligibility"
+    ],
+    "keywords": ["reserved", "relaxation", "sc", "st", "obc", "pwd", "category", "percentage"],
+    "answer": "Sample campus policy: In line with standard regulatory norms, a 5% relaxation in minimum qualifying aggregate marks (for example, 45% instead of 50%) is typically extended to eligible SC/ST/OBC/PwD candidates upon submission of valid government-issued certificates."
+  },
+  {
+    "id": "fee-01",
+    "category": "Fee Structure",
+    "question": "What is the annual tuition fee structure?",
+    "variations": [
+      "What is the fee structure?",
+      "How much are the college tuition fees per year?",
+      "Semester fee breakdown for undergraduate and PG courses",
+      "Cost of studying and total academic fees"
+    ],
+    "keywords": ["fees", "tuition", "fee structure", "cost", "annual", "semester", "charges"],
+    "answer": "Sample campus fee guide: Tuition fees vary by program—typically ranging from $1,800 to $3,200 equivalent per academic year for standard undergraduate tracks and $2,400 to $4,000 for specialized engineering or MBA tracks, excluding refundable caution deposits and optional hostel charges."
+  },
+  {
+    "id": "fee-02",
+    "category": "Fee Structure",
+    "question": "What payment methods are accepted for paying college fees?",
+    "variations": [
+      "How can I pay my semester fees online?",
+      "Does the college accept UPI, cards, net banking, or demand draft?",
+      "Fee payment portal instructions"
+    ],
+    "keywords": ["payment", "pay", "online", "upi", "card", "net banking", "receipt", "portal"],
+    "answer": "Sample campus policy: Fees can be paid securely through the Student Finance Portal via net banking, debit/credit cards, UPI, or NEFT/RTGS challan. Digital receipts are generated immediately upon transaction confirmation."
+  },
+  {
+    "id": "fee-03",
+    "category": "Fee Structure",
+    "question": "Can tuition fees be paid in installments?",
+    "variations": [
+      "Is there an EMI or installment option for college fees?",
+      "Can I pay my annual fee semester-wise?",
+      "Requesting a fee payment extension"
+    ],
+    "keywords": ["installment", "emi", "split", "semester-wise", "extension", "due date"],
+    "answer": "Sample campus policy: Tuition is billed semester-wise rather than all at once. Students experiencing documented financial hardship may apply through the Accounts Office before the billing due date for a short-term installment plan."
+  },
+  {
+    "id": "fee-04",
+    "category": "Fee Structure",
+    "question": "What is the fee refund policy if I withdraw my admission?",
+    "variations": [
+      "Can I get a refund if I cancel my seat?",
+      "Admission cancellation and refund rules",
+      "Refund timeline after withdrawal"
+    ],
+    "keywords": ["refund", "withdraw", "cancellation", "cancel", "deduction", "caution deposit"],
+    "answer": "Sample campus policy: Tuition refunds upon formal withdrawal follow regulatory guidelines—full or near-full refunds (minus a nominal administrative processing charge) apply before the official commencement of classes, with pro-rata deductions afterward. Caution deposits are refunded upon No-Dues clearance."
+  },
+  {
+    "id": "fee-05",
+    "category": "Fee Structure",
+    "question": "Is there a late fee fine for delayed payment?",
+    "variations": [
+      "Penalty for paying semester fees after the deadline",
+      "What happens if I miss the fee due date?",
+      "Late payment charges"
+    ],
+    "keywords": ["late fee", "fine", "penalty", "overdue", "deadline", "delay"],
+    "answer": "Sample campus policy: A grace period of 7 calendar days is generally provided after the due date. Payments made beyond the grace window incur a nominal daily or weekly late fee, and prolonged non-payment may temporarily restrict exam hall ticket generation."
+  },
+  {
+    "id": "fee-06",
+    "category": "Fee Structure",
+    "question": "Are there additional charges beyond tuition such as exam or lab fees?",
+    "variations": [
+      "What miscellaneous fees are included in the fee structure?",
+      "Do students pay separately for library, laboratory, and examination fees?",
+      "Hidden charges in college fees"
+    ],
+    "keywords": ["additional", "exam fee", "lab fee", "miscellaneous", "development fee", "charges"],
+    "answer": "Sample campus fee guide: Alongside base tuition, semester bills itemize a modest examination fee, laboratory and technology access charge, and student activity fee. Optional services such as hostel accommodation, dining mess, and campus transport are billed separately."
+  },
+  {
+    "id": "fee-07",
+    "category": "Fee Structure",
+    "question": "Is there a refundable caution deposit at the time of admission?",
+    "variations": [
+      "How much is the security deposit and when is it returned?",
+      "Caution money refund process after graduation",
+      "Security deposit rules"
+    ],
+    "keywords": ["caution deposit", "security deposit", "refundable", "no dues", "graduation"],
+    "answer": "Sample campus policy: Yes, a one-time refundable caution deposit is collected during initial enrollment to cover library and laboratory equipment security. It is refunded to the student's bank account upon graduation or formal withdrawal after No-Dues clearance."
+  },
+  {
+    "id": "fee-08",
+    "category": "Fee Structure",
+    "question": "Where can I download my official fee receipt and fee structure letter?",
+    "variations": [
+      "How do I get a duplicate fee receipt for tax or loan purposes?",
+      "Download semester payment invoice",
+      "Fee statement on student portal"
+    ],
+    "keywords": ["receipt", "invoice", "download", "fee letter", "tax", "statement"],
+    "answer": "Sample campus policy: All paid fee receipts, semester invoices, and official fee structure certificates for bank loans or employer reimbursement can be downloaded anytime from the Finance & Receipts tab on the Student Portal."
+  },
+  {
+    "id": "fee-09",
+    "category": "Fee Structure",
+    "question": "What happens if an online fee payment fails or gets debited twice?",
+    "variations": [
+      "Money deducted from bank account but fee status shows unpaid",
+      "Double payment refund during online fee submission",
+      "Failed fee transaction resolution"
+    ],
+    "keywords": ["failed", "deducted", "double payment", "transaction", "reconciliation", "accounts"],
+    "answer": "Sample campus policy: If your bank account is debited while the portal shows pending, wait 24 to 48 hours for automatic payment gateway reconciliation. For duplicate debits, email the transaction reference number and bank statement screenshot to the Accounts Office for verification and reversal."
+  },
+  {
+    "id": "fee-10",
+    "category": "Fee Structure",
+    "question": "Do tuition fees increase every academic year?",
+    "variations": [
+      "Is the fee structure locked for the full duration of the course?",
+      "Annual tuition hike policy for continuing students",
+      "Will my semester fee change in second or third year?"
+    ],
+    "keywords": ["increase", "hike", "locked", "fixed", "annual", "continuing"],
+    "answer": "Sample campus policy: For admitted cohorts, base tuition typically remains fixed for the standard duration of the degree program, though statutory examination fees or optional hostel and transport charges may be adjusted marginally for inflation."
+  },
+  {
+    "id": "fee-11",
+    "category": "Fee Structure",
+    "question": "Are cash payments accepted at the college fee counter?",
+    "variations": [
+      "Can I pay fees in person at the Accounts Office?",
+      "Offline fee payment via demand draft or cheque",
+      "Does the college counter take cash?"
+    ],
+    "keywords": ["cash", "offline", "demand draft", "cheque", "counter", "accounts office"],
+    "answer": "Sample campus policy: Digital payment via the Student Portal is strongly preferred for instant receipts. The Accounts Counter accepts Demand Drafts (DD) and POS card payments during working hours, while large cash deposits are restricted under standard compliance norms."
+  },
+  {
+    "id": "fee-12",
+    "category": "Fee Structure",
+    "question": "What is the fee for backlog or supplementary examinations?",
+    "variations": [
+      "How much do I pay per paper for arrear exams?",
+      "Re-exam and revaluation fee details",
+      "Cost of supplementary exam registration"
+    ],
+    "keywords": ["backlog fee", "supplementary fee", "revaluation fee", "per paper", "arrear"],
+    "answer": "Sample campus policy: Supplementary or backlog examination registration carries a nominal per-course examination fee, payable online when submitting the re-examination form through the Examination Cell portal."
+  },
+  {
+    "id": "fee-13",
+    "category": "Fee Structure",
+    "question": "Can parents pay student fees directly without logging into the student portal?",
+    "variations": [
+      "Parent payment link for college tuition",
+      "How can guardians pay semester fees online?",
+      "Guest fee payment portal"
+    ],
+    "keywords": ["parents", "guardian", "pay", "roll number", "portal", "link"],
+    "answer": "Sample campus policy: Yes, parents or guardians can use the Quick Pay option on the Finance Portal by entering the student's roll number and date of birth to view pending dues and complete payment securely."
+  },
+  {
+    "id": "exm-01",
+    "category": "Examinations",
+    "question": "How are semester examinations and internal assessments weighted?",
+    "variations": [
+      "Grading system and exam pattern",
+      "Internal marks vs end-semester exam ratio",
+      "How is CGPA calculated?"
+    ],
+    "keywords": ["exam", "examination", "grading", "internal", "assessment", "cgpa", "sgpa", "marks", "pattern"],
+    "answer": "Sample campus policy: Courses typically use a continuous evaluation model combining internal assessments (quizzes, assignments, mid-term tests, and lab work accounting for 30%–40%) with an end-semester university examination (60%–70%). Grades are awarded on a 10-point SGPA/CGPA scale."
+  },
+  {
+    "id": "exm-02",
+    "category": "Examinations",
+    "question": "How and when do I download my exam hall ticket or admit card?",
+    "variations": [
+      "Where can I get my examination admit card?",
+      "Hall ticket download instructions",
+      "Requirements to get an exam permit"
+    ],
+    "keywords": ["hall ticket", "admit card", "exam", "download", "clearance", "permit"],
+    "answer": "Sample campus policy: Exam admit cards are released on the Student Portal 7 to 10 days before the start of end-semester examinations. Downloading the hall ticket requires meeting the minimum attendance threshold and clearing current semester fee dues."
+  },
+  {
+    "id": "exm-03",
+    "category": "Examinations",
+    "question": "What is the process for supplementary or backlog exams?",
+    "variations": [
+      "How do I clear a failed subject or arrear?",
+      "Re-examination registration for backlogs",
+      "What happens if I fail an exam?"
+    ],
+    "keywords": ["backlog", "supplementary", "arrear", "fail", "reappear", "re-exam", "clear"],
+    "answer": "Sample campus policy: Students who do not pass a course may register for supplementary or backlog examinations scheduled in the subsequent semester or summer term. Exam registration forms and nominal per-paper fees are submitted through the Examination Cell portal."
+  },
+  {
+    "id": "exm-04",
+    "category": "Examinations",
+    "question": "Can I apply for exam paper revaluation or rechecking?",
+    "variations": [
+      "How to request answer sheet re-evaluation?",
+      "Marks verification and photocopy of answer script",
+      "Appeal my semester exam grade"
+    ],
+    "keywords": ["revaluation", "rechecking", "retotaling", "answer script", "review", "marks"],
+    "answer": "Sample campus policy: Students may apply online for answer script inspection or revaluation within 7 working days of result publication by paying the prescribed per-course review fee. Revised marks, if any, are updated on the official transcript."
+  },
+  {
+    "id": "exm-05",
+    "category": "Examinations",
+    "question": "Where can I check the exam timetable and semester results?",
+    "variations": [
+      "When are semester exam dates and results announced?",
+      "View date sheet and mark sheet online",
+      "Examination schedule portal"
+    ],
+    "keywords": ["timetable", "date sheet", "results", "scorecard", "schedule", "published"],
+    "answer": "Sample campus policy: Final exam date sheets are published on the Examination Notice Board and Student Portal at least 3 weeks prior to exams. Semester results are typically declared within 3 to 4 weeks after the final exam concludes."
+  },
+  {
+    "id": "exm-06",
+    "category": "Examinations",
+    "question": "What is the minimum passing mark in theory and practical exams?",
+    "variations": [
+      "Pass percentage required in each subject",
+      "Minimum marks to pass internal and external exams",
+      "Passing grade criteria"
+    ],
+    "keywords": ["passing mark", "pass percentage", "minimum marks", "theory", "practical", "pass"],
+    "answer": "Sample campus policy: Students generally must score at least 40% overall (and meet minimum external exam thresholds such as 35%–40% in the end-semester paper and 50% in practical/lab courses) to earn a passing grade."
+  },
+  {
+    "id": "exm-07",
+    "category": "Examinations",
+    "question": "Are makeup exams conducted if I miss an exam due to medical emergency?",
+    "variations": [
+      "What happens if I am hospitalized during mid-term or semester exams?",
+      "Re-test policy for genuine medical absence",
+      "Missed examination rules"
+    ],
+    "keywords": ["makeup", "medical emergency", "missed exam", "re-test", "hospitalized", "absence"],
+    "answer": "Sample campus policy: Students who miss internal or mid-term exams due to documented hospitalization or bereavement may apply with medical certificates to the Head of Department for a makeup test. Missed end-semester papers are typically cleared in the next supplementary cycle."
+  },
+  {
+    "id": "exm-08",
+    "category": "Examinations",
+    "question": "What items are allowed or prohibited inside the examination hall?",
+    "variations": [
+      "Can I bring a scientific calculator into the exam room?",
+      "Exam hall rules for smartwatches and mobile phones",
+      "Permitted stationery during exams"
+    ],
+    "keywords": ["calculator", "smartwatch", "mobile", "prohibited", "exam hall", "stationery"],
+    "answer": "Sample campus policy: Students must carry their printed hall ticket, student ID card, and basic stationery. Non-programmable scientific calculators are allowed only where specified on the question paper. Mobile phones, smartwatches, and unauthorized notes are strictly prohibited."
+  },
+  {
+    "id": "exm-09",
+    "category": "Examinations",
+    "question": "How are practical and viva-voce examinations conducted?",
+    "variations": [
+      "External lab exam and project viva format",
+      "How are laboratory exams graded?",
+      "Practical examination schedule"
+    ],
+    "keywords": ["practical", "viva", "lab exam", "experiment", "record", "external examiner"],
+    "answer": "Sample campus policy: End-semester practical exams are evaluated jointly by internal faculty and an external examiner, combining lab record completion, live experiment execution or coding implementation, and an oral viva-voce."
+  },
+  {
+    "id": "exm-10",
+    "category": "Examinations",
+    "question": "How can I apply for an official transcript or duplicate mark sheet?",
+    "variations": [
+      "Get sealed transcripts for higher studies or WES",
+      "Lost original mark sheet replacement process",
+      "Download provisional degree certificate"
+    ],
+    "keywords": ["transcript", "duplicate", "mark sheet", "provisional", "degree", "certificate"],
+    "answer": "Sample campus policy: Requests for official sealed transcripts, migration certificates, or duplicate mark sheets can be submitted online through the Examination Cell Services portal along with ID proof and the applicable processing fee."
+  },
+  {
+    "id": "exm-11",
+    "category": "Examinations",
+    "question": "Can I apply for grade improvement if I already passed a course?",
+    "variations": [
+      "Is there an improvement exam to boost CGPA?",
+      "Retake a passed subject for better marks",
+      "Grade improvement rules"
+    ],
+    "keywords": ["improvement", "boost", "cgpa", "retake", "better marks"],
+    "answer": "Sample campus policy: Eligible students wishing to improve low passing grades in select theory courses may apply for an improvement examination within the permitted academic window, subject to university regulation caps."
+  },
+  {
+    "id": "exm-12",
+    "category": "Examinations",
+    "question": "What are the rules regarding unfair means or malpractice during exams?",
+    "variations": [
+      "Consequences of cheating in college exams",
+      "Unfair means committee policy",
+      "Plagiarism and exam misconduct penalties"
+    ],
+    "keywords": ["unfair means", "cheating", "malpractice", "plagiarism", "disqualification"],
+    "answer": "Sample campus policy: Any form of cheating, impersonation, or unauthorized material in examinations is referred to the Unfair Means Examination Committee and can result in cancellation of the paper, semester disqualification, or strict disciplinary action."
+  },
+  {
+    "id": "exm-13",
+    "category": "Examinations",
+    "question": "How do I convert my CGPA into an equivalent percentage?",
+    "variations": [
+      "CGPA to percentage conversion formula",
+      "How is 10-point grading converted to percentage?",
+      "Grade card conversion certificate"
+    ],
+    "keywords": ["cgpa", "percentage", "convert", "formula", "10-point", "grade"],
+    "answer": "Sample campus policy: On a standard 10-point grading scale, equivalent percentage is commonly computed using the official university conversion formula printed on the reverse of the grade card (typically CGPA multiplied by 9.5 or CGPA minus 0.5 times 10, depending on the regulation)."
+  },
+  {
+    "id": "att-01",
+    "category": "Attendance",
+    "question": "What is the minimum attendance requirement to appear in exams?",
+    "variations": [
+      "What is the attendance requirement?",
+      "How much attendance percentage is mandatory?",
+      "Attendance policy for writing semester exams",
+      "Is 75 percent attendance compulsory?"
+    ],
+    "keywords": ["attendance", "75%", "percentage", "mandatory", "compulsory", "minimum", "requirement"],
+    "answer": "Sample campus policy: Students are expected to maintain at least 75% attendance in each registered theory and laboratory course to be eligible to appear in the end-semester examination."
+  },
+  {
+    "id": "att-02",
+    "category": "Attendance",
+    "question": "How can I check my current attendance percentage?",
+    "variations": [
+      "Where do I track my daily class attendance?",
+      "View subject-wise attendance record",
+      "Student portal attendance dashboard"
+    ],
+    "keywords": ["check", "track", "attendance", "portal", "record", "subject-wise", "percentage"],
+    "answer": "Sample campus policy: Subject-wise and overall attendance percentages are updated daily by faculty and can be monitored in real time on the Student Portal and campus mobile companion."
+  },
+  {
+    "id": "att-03",
+    "category": "Attendance",
+    "question": "Can medical leave or official duty be condoned for attendance?",
+    "variations": [
+      "Does medical leave count toward attendance relaxation?",
+      "Attendance condonation for illness or sports events",
+      "How to submit a medical certificate for missed classes?"
+    ],
+    "keywords": ["medical", "leave", "condonation", "relaxation", "duty", "sports", "certificate", "excused"],
+    "answer": "Sample campus policy: Students with attendance between 65% and 74% due to verified medical emergencies or official university representation (hackathons, sports, NCC/NSS) may apply for condonation with supporting medical records or faculty authorization within 5 days of returning."
+  },
+  {
+    "id": "att-04",
+    "category": "Attendance",
+    "question": "What happens if my attendance falls below the minimum limit?",
+    "variations": [
+      "Consequences of low attendance shortage",
+      "Will I be detained if my attendance is under 75%?",
+      "Short attendance penalty"
+    ],
+    "keywords": ["shortage", "low attendance", "detained", "debarred", "repeat", "condonation"],
+    "answer": "Sample campus policy: If attendance drops below the minimum permissible limit without approved medical or duty condonation, the student may be detained from sitting in that course's end-semester exam and required to complete make-up classes or re-register in the next offering."
+  },
+  {
+    "id": "att-05",
+    "category": "Attendance",
+    "question": "Who do I contact if there is an error in my attendance record?",
+    "variations": [
+      "My attendance was marked absent by mistake",
+      "How to fix wrong attendance entry?",
+      "Attendance discrepancy correction"
+    ],
+    "keywords": ["error", "mistake", "wrong", "correction", "discrepancy", "faculty", "advisor"],
+    "answer": "Sample campus policy: Report any marking discrepancy directly to the concerned course instructor within 48 hours of the class session. Approved corrections are updated in the system by the faculty member or Department Coordinator."
+  },
+  {
+    "id": "att-06",
+    "category": "Attendance",
+    "question": "Is attendance tracked separately for theory classes and laboratory sessions?",
+    "variations": [
+      "Do lab classes have their own 75% attendance rule?",
+      "Separate attendance calculation for theory and practicals",
+      "How is combined attendance calculated?"
+    ],
+    "keywords": ["theory", "laboratory", "practical", "separate", "attendance", "calculated"],
+    "answer": "Sample campus policy: Yes, attendance is recorded separately for each registered theory course and laboratory section, and students must satisfy the minimum attendance threshold in both components."
+  },
+  {
+    "id": "att-07",
+    "category": "Attendance",
+    "question": "Do students get duty leave for hackathons, technical fests, or placement drives?",
+    "variations": [
+      "Is attendance granted for attending off-campus competitions or interviews?",
+      "On-duty leave for campus placement tests",
+      "Official duty attendance approval"
+    ],
+    "keywords": ["duty leave", "on-duty", "hackathon", "competition", "placement", "fest"],
+    "answer": "Sample campus policy: Students officially nominated to represent the college in technical competitions, sports tournaments, cultural festivals, or scheduled placement drives may receive On-Duty (OD) attendance credit upon submitting prior HOD or Placement Cell approval."
+  },
+  {
+    "id": "att-08",
+    "category": "Attendance",
+    "question": "How are parents notified about low student attendance?",
+    "variations": [
+      "Does the college send attendance shortage alerts to parents?",
+      "Monthly attendance warning notices",
+      "Mentor notifications for missed classes"
+    ],
+    "keywords": ["parents", "alerts", "warning", "notify", "shortage", "mentor"],
+    "answer": "Sample campus policy: Faculty mentors review attendance monthly and send automated portal/SMS alerts to students and guardians whenever attendance drops below 75%, allowing early intervention and counseling."
+  },
+  {
+    "id": "att-09",
+    "category": "Attendance",
+    "question": "How is attendance recorded in classrooms and labs?",
+    "variations": [
+      "Does the college use biometric, QR code, or roll-call attendance?",
+      "When is daily attendance uploaded?",
+      "Digital attendance system"
+    ],
+    "keywords": ["recorded", "biometric", "qr", "roll call", "digital", "erp"],
+    "answer": "Sample campus policy: Instructors record attendance during each lecture and lab session directly via the Campus ERP or smart classroom portal, and updates reflect on student dashboards the same day."
+  },
+  {
+    "id": "att-10",
+    "category": "Attendance",
+    "question": "What is the grace window for arriving late to class?",
+    "variations": [
+      "If I am 5 minutes late, will I be marked absent?",
+      "Classroom late entry rules",
+      "Tardiness policy for morning lectures"
+    ],
+    "keywords": ["late", "grace", "tardy", "morning", "entry", "absent"],
+    "answer": "Sample campus policy: Most faculty permit a 5-to-10-minute grace period at the start of a lecture for transit between buildings, though repeated late arrivals may be marked absent at the instructor's discretion."
+  },
+  {
+    "id": "att-11",
+    "category": "Attendance",
+    "question": "Can extra remedial classes help recover short attendance?",
+    "variations": [
+      "How to make up for missed lectures before exams?",
+      "Extra classes for attendance recovery",
+      "Catch-up sessions for detained risk students"
+    ],
+    "keywords": ["remedial", "extra classes", "recover", "make up", "shortage"],
+    "answer": "Sample campus policy: Departments occasionally schedule remedial or extra academic sessions toward the end of a semester; attending these documented sessions counts toward total delivered classes and helps borderline students reach eligibility."
+  },
+  {
+    "id": "att-12",
+    "category": "Attendance",
+    "question": "Does attendance start counting from the first day of classes if I join late?",
+    "variations": [
+      "Attendance rules for late admission or spot-round students",
+      "How is attendance calculated for newly joined students?",
+      "Spot admission attendance adjustment"
+    ],
+    "keywords": ["late admission", "spot round", "first day", "enrollment date", "calculated"],
+    "answer": "Sample campus policy: For candidates admitted during late counseling or spot rounds, attendance percentage is calculated from their official date of enrollment rather than the start of the semester."
+  },
+  {
+    "id": "sch-01",
+    "category": "Scholarships",
+    "question": "What scholarships and financial aid options are available?",
+    "variations": [
+      "Are scholarships available?",
+      "Does the college offer scholarships?",
+      "Types of scholarships offered by the college",
+      "Merit and need-based financial aid",
+      "Fee waiver schemes for students"
+    ],
+    "keywords": ["scholarships", "available", "financial aid", "merit", "need-based", "fee waiver", "grant", "bursary"],
+    "answer": "Sample campus policy: The college facilitates merit scholarships for top entrance and semester rank-holders, need-based tuition waivers for economically disadvantaged students, sports/cultural excellence grants, and external government scholarship portals."
+  },
+  {
+    "id": "sch-02",
+    "category": "Scholarships",
+    "question": "How do I apply for a college scholarship?",
+    "variations": [
+      "Scholarship application process and deadline",
+      "Where to submit scholarship forms and income certificates?",
+      "Steps to claim tuition concession"
+    ],
+    "keywords": ["apply", "scholarship", "form", "income certificate", "process", "deadline", "aid"],
+    "answer": "Sample campus policy: Eligible students apply through the Financial Aid & Scholarships section of the Student Portal during the first month of each academic year, uploading academic transcripts, family income documentation (for need-based aid), and bank details."
+  },
+  {
+    "id": "sch-03",
+    "category": "Scholarships",
+    "question": "What CGPA is required to renew a merit scholarship?",
+    "variations": [
+      "Scholarship renewal conditions every year",
+      "Can I lose my scholarship if my grades drop?",
+      "Minimum GPA to keep scholarship active"
+    ],
+    "keywords": ["renew", "renewal", "cgpa", "gpa", "maintain", "scholarship", "condition"],
+    "answer": "Sample campus policy: Merit scholarships are typically reviewed annually. Renewal generally requires maintaining a minimum CGPA of 8.0 or above, passing all courses on the first attempt without backlogs, and meeting the 75% attendance requirement."
+  },
+  {
+    "id": "sch-04",
+    "category": "Scholarships",
+    "question": "Does the college assist with education loans?",
+    "variations": [
+      "How to get bonafide certificate for bank student loan?",
+      "Education loan documentation from college",
+      "Bank tie-ups for student loans"
+    ],
+    "keywords": ["loan", "education loan", "bank", "bonafide", "fee letter", "financing"],
+    "answer": "Sample campus policy: Yes, the Student Services office issues official admission confirmation letters, bonafide certificates, and itemized fee structures required by nationalized and private banks to process student education loans."
+  },
+  {
+    "id": "sch-05",
+    "category": "Scholarships",
+    "question": "Can I combine government scholarships with institutional fee waivers?",
+    "variations": [
+      "Are students allowed to hold two scholarships at once?",
+      "Stacking external and internal scholarships",
+      "Government scholarship portal verification"
+    ],
+    "keywords": ["government", "combine", "multiple", "external", "scholarship", "waiver", "nodal"],
+    "answer": "Sample campus policy: Students receiving an external government tuition reimbursement generally cannot combine it with an overlapping full institutional tuition waiver, though supplemental book grants or hostel stipends may remain eligible depending on the scheme rules."
+  },
+  {
+    "id": "sch-06",
+    "category": "Scholarships",
+    "question": "Are scholarships available for high entrance exam ranks or board toppers?",
+    "variations": [
+      "Merit scholarship based on 12th percentage or JEE rank",
+      "First-year tuition discount for top rankers",
+      "Entrance score scholarship slabs"
+    ],
+    "keywords": ["entrance", "rank", "topper", "12th percentage", "first year", "discount", "slabs"],
+    "answer": "Sample campus policy: Incoming undergraduate students scoring 90%+ in qualifying board exams or achieving top percentiles in recognized entrance tests may qualify for tiered first-year tuition waivers ranging from 25% to 100%."
+  },
+  {
+    "id": "sch-07",
+    "category": "Scholarships",
+    "question": "Are there sports or cultural excellence scholarships?",
+    "variations": [
+      "Financial aid for state and national level athletes",
+      "Scholarship for arts, music, or sports achievers",
+      "Sports quota tuition waiver"
+    ],
+    "keywords": ["sports", "cultural", "athlete", "national", "state level", "excellence"],
+    "answer": "Sample campus policy: Students with verified state, national, or international representation in recognized sports or cultural disciplines can apply for partial tuition waivers and dedicated coaching support through the Sports & Cultural Scholarship Committee."
+  },
+  {
+    "id": "sch-08",
+    "category": "Scholarships",
+    "question": "Is there a sibling or alumni family fee concession?",
+    "variations": [
+      "Discount if my brother or sister already studies at the college",
+      "Alumni ward scholarship policy",
+      "Family fee concession"
+    ],
+    "keywords": ["sibling", "brother", "sister", "alumni", "family", "concession"],
+    "answer": "Sample campus policy: A nominal sibling tuition concession (commonly 10% on one sibling's tuition) or alumni-ward grant is offered upon submitting valid enrollment and relationship proof during annual fee billing."
+  },
+  {
+    "id": "sch-09",
+    "category": "Scholarships",
+    "question": "What documents are needed for need-based financial aid?",
+    "variations": [
+      "Income certificate rules for means-cum-merit scholarship",
+      "Financial aid verification documents",
+      "Family income proof for fee waiver"
+    ],
+    "keywords": ["need-based", "income", "financial aid", "documents", "salary slip", "means"],
+    "answer": "Sample campus policy: Need-based scholarship applications require an official annual family income certificate issued by a competent revenue authority, recent tax returns or salary slips of earning members, and academic transcripts."
+  },
+  {
+    "id": "sch-10",
+    "category": "Scholarships",
+    "question": "When and how is scholarship money disbursed?",
+    "variations": [
+      "Is scholarship deducted from tuition fees or sent to bank account?",
+      "Scholarship disbursement timeline",
+      "When do I receive my scholarship amount?"
+    ],
+    "keywords": ["disbursed", "bank account", "deducted", "timeline", "credit"],
+    "answer": "Sample campus policy: Institutional scholarships are typically adjusted directly against the upcoming semester tuition invoice, while external government scholarships are disbursed via Direct Benefit Transfer (DBT) to the student's linked bank account."
+  },
+  {
+    "id": "sch-11",
+    "category": "Scholarships",
+    "question": "Are research stipends or teaching assistantships offered to PG students?",
+    "variations": [
+      "Stipend for GATE-qualified M.Tech or PhD scholars",
+      "Graduate teaching assistantship opportunities",
+      "Financial support for postgraduate researchers"
+    ],
+    "keywords": ["stipend", "assistantship", "gate", "mtech", "research", "pg"],
+    "answer": "Sample campus policy: Eligible full-time M.Tech and PhD scholars may apply for research or teaching assistantships that provide a monthly stipend in exchange for assisting faculty with undergraduate lab sessions and research projects."
+  },
+  {
+    "id": "sch-12",
+    "category": "Scholarships",
+    "question": "Who verifies external government scholarship applications on campus?",
+    "variations": [
+      "Nodal officer for National Scholarship Portal (NSP) verification",
+      "Where to submit state scholarship printout for college approval?",
+      "Scholarship desk contact"
+    ],
+    "keywords": ["nodal officer", "nsp", "government", "verify", "approval", "scholarship desk"],
+    "answer": "Sample campus policy: The Institutional Scholarship Nodal Officer in the Student Welfare Office verifies all National and State Scholarship Portal applications once students upload their bonafide and fee receipt copies."
+  },
+  {
+    "id": "sch-13",
+    "category": "Scholarships",
+    "question": "Can current students apply for a scholarship if they didn't get one at admission?",
+    "variations": [
+      "Mid-degree merit scholarship for second or third year students",
+      "Can I earn a scholarship based on semester CGPA?",
+      "Scholarships for continuing students"
+    ],
+    "keywords": ["continuing", "second year", "semester", "cgpa", "mid-degree", "merit"],
+    "answer": "Sample campus policy: Yes, continuing students who rank in the top 5% of their department in annual university examinations with zero backlogs are eligible to apply for Academic Excellence Scholarships for the following year."
+  },
+  {
+    "id": "plc-01",
+    "category": "Placements and Internships",
+    "question": "How are campus placements conducted and how does the placement cell support students?",
+    "variations": [
+      "How are placements conducted?",
+      "How does the campus placement cell support students?",
+      "What services does the Training and Placement Cell provide?",
+      "Placement preparation and career support",
+      "Resume workshops and mock interviews"
+    ],
+    "keywords": ["placement", "conducted", "career", "training", "tpo", "resume", "mock interview", "recruiters", "jobs"],
+    "answer": "Sample campus profile: The Training and Placement Cell conducts aptitude coaching, technical coding bootcamps, resume reviews, and mock interviews starting from the pre-final year, and coordinates multi-stage campus drives consisting of pre-placement talks, online assessments, technical rounds, and HR interviews."
+  },
+  {
+    "id": "plc-02",
+    "category": "Placements and Internships",
+    "question": "When do campus placement drives begin?",
+    "variations": [
+      "Which semester do companies visit for recruitment?",
+      "Placement season timeline for final-year students",
+      "When can students sit for job interviews?"
+    ],
+    "keywords": ["placement", "drives", "season", "timeline", "final year", "semester", "companies"],
+    "answer": "Sample campus schedule: Pre-placement talks and internship-to-PPO drives begin in the summer before the final year (July–August), while full-time campus placement drives run actively across the 7th and 8th semesters."
+  },
+  {
+    "id": "plc-03",
+    "category": "Placements and Internships",
+    "question": "What is the eligibility criteria to participate in campus placements?",
+    "variations": [
+      "Minimum CGPA needed to sit for placement interviews",
+      "Are students with backlogs allowed in placements?",
+      "Placement registration rules"
+    ],
+    "keywords": ["eligibility", "placement", "cgpa", "backlogs", "sit", "register", "criteria"],
+    "answer": "Sample campus policy: Students must register with the Placement Cell, maintain acceptable academic standing (individual recruiters commonly set cutoffs around 6.5–7.5 CGPA with zero active backlogs), and meet placement training attendance benchmarks."
+  },
+  {
+    "id": "plc-04",
+    "category": "Placements and Internships",
+    "question": "Does the college provide internships and help students find summer internships?",
+    "variations": [
+      "Does the college provide internships?",
+      "Does the college help students find summer internships?",
+      "Internship opportunities through the placement office",
+      "How to get a summer internship or PPO?",
+      "Corporate internship partnerships"
+    ],
+    "keywords": ["internship", "internships", "provide", "summer", "ppo", "pre-placement offer", "companies", "stipend"],
+    "answer": "Sample campus policy: Yes, the Placement Cell partners with technology firms, startups, and research labs to coordinate 6-to-8-week summer internships after the third year as well as semester-long final-year internships that frequently convert into Pre-Placement Offers (PPOs)."
+  },
+  {
+    "id": "plc-05",
+    "category": "Placements and Internships",
+    "question": "What kinds of companies and job roles recruit on campus?",
+    "variations": [
+      "Top recruiters and average placement packages",
+      "Which industries hire graduates from the college?",
+      "Job profiles offered during placements"
+    ],
+    "keywords": ["companies", "recruiters", "package", "salary", "roles", "software", "analytics", "core"],
+    "answer": "Sample campus profile: Recruiting partners span software engineering, data science, cloud consulting, fintech, core engineering, and management trainee roles. Annual placement reports summarizing participating recruiters and salary bands are published on the Career Services page."
+  },
+  {
+    "id": "plc-06",
+    "category": "Placements and Internships",
+    "question": "Can a student hold more than one job offer during campus placements?",
+    "variations": [
+      "Multiple job offers and dream company policy",
+      "Can I sit for another company after getting placed?",
+      "One student one job vs dream offer rules"
+    ],
+    "keywords": ["multiple offers", "dream offer", "placed", "second offer", "policy"],
+    "answer": "Sample campus policy: Under a tiered placement policy, placed students are typically permitted to apply for one higher-compensation 'Dream' or 'Super-Dream' category offer so all graduating students receive fair initial opportunities."
+  },
+  {
+    "id": "plc-07",
+    "category": "Placements and Internships",
+    "question": "Are internships mandatory to complete the degree?",
+    "variations": [
+      "Do students have to complete an internship before graduating?",
+      "Are summer internships compulsory for B.Tech and MBA?",
+      "Internship certificate requirement"
+    ],
+    "keywords": ["mandatory", "compulsory", "internship", "credit", "graduate", "certificate"],
+    "answer": "Sample campus policy: Most undergraduate engineering, computing, and MBA programs include a mandatory 6-to-8-week summer internship or industry project component carrying academic credits and an evaluation viva."
+  },
+  {
+    "id": "plc-08",
+    "category": "Placements and Internships",
+    "question": "Can students pursue off-campus internships or self-arranged internships?",
+    "variations": [
+      "How to get NOC for an off-campus internship?",
+      "Will my self-found internship count for academic credits?",
+      "External internship approval process"
+    ],
+    "keywords": ["off-campus", "self-arranged", "noc", "external internship", "approval"],
+    "answer": "Sample campus policy: Yes, students may secure off-campus internships independently. Request a No Objection Certificate (NOC) from the Training & Placement Office with the company offer letter so the internship qualifies for academic credit."
+  },
+  {
+    "id": "plc-09",
+    "category": "Placements and Internships",
+    "question": "Does the college provide placement training for aptitude and coding?",
+    "variations": [
+      "Soft skills, DSA, and aptitude preparation classes",
+      "Are mock interviews and resume reviews free for students?",
+      "Career readiness bootcamps"
+    ],
+    "keywords": ["training", "aptitude", "coding", "dsa", "soft skills", "bootcamp", "mock interview"],
+    "answer": "Sample campus profile: Yes, structured employability modules covering quantitative aptitude, data structures and algorithms, group discussions, and technical mock interviews are integrated from the 5th semester onward at no extra charge."
+  },
+  {
+    "id": "plc-10",
+    "category": "Placements and Internships",
+    "question": "Are alumni networks involved in mentoring and job referrals?",
+    "variations": [
+      "Alumni mentorship program for career guidance",
+      "Does the alumni cell help with placements and internships?",
+      "Connect with graduates working in industry"
+    ],
+    "keywords": ["alumni", "mentoring", "referrals", "network", "career guidance"],
+    "answer": "Sample campus profile: The Alumni Relations Cell pairs final-year students with industry alumni for domain mentorship, portfolio critiques, and referral drives across product companies and startups."
+  },
+  {
+    "id": "plc-11",
+    "category": "Placements and Internships",
+    "question": "What support is given to students planning higher studies instead of placements?",
+    "variations": [
+      "Guidance for GATE, GRE, CAT, or studying abroad",
+      "Can students opt out of placements for masters?",
+      "Higher education counseling cell"
+    ],
+    "keywords": ["higher studies", "gate", "gre", "cat", "abroad", "opt out", "masters"],
+    "answer": "Sample campus profile: The Career Counseling Cell supports students aiming for GATE, CAT, GRE, or international graduate admissions through statement-of-purpose workshops, recommendation letter coordination, and faculty mentoring."
+  },
+  {
+    "id": "plc-12",
+    "category": "Placements and Internships",
+    "question": "Is there an incubation center or startup support for student entrepreneurs?",
+    "variations": [
+      "Does the college fund or mentor student startups?",
+      "Entrepreneurship cell and innovation hub",
+      "Startup leave or seed grant support"
+    ],
+    "keywords": ["startup", "entrepreneurship", "incubation", "e-cell", "seed grant", "innovation"],
+    "answer": "Sample campus profile: Yes, the Campus Innovation & Incubation Cell offers co-working space, faculty and angel mentorship, prototype grants, and patent-filing assistance for student-led startups."
+  },
+  {
+    "id": "plc-13",
+    "category": "Placements and Internships",
+    "question": "How do students register on the campus placement portal?",
+    "variations": [
+      "Steps to activate my placement profile",
+      "Documents required for TPO registration",
+      "Placement portal login instructions"
+    ],
+    "keywords": ["register", "placement portal", "profile", "tpo", "resume", "upload"],
+    "answer": "Sample campus policy: Pre-final year students receive activation links via their institutional email before the placement season begins, where they upload verified semester mark sheets, a standardized resume, and career preferences."
+  },
+  {
+    "id": "hst-01",
+    "category": "Hostel Facilities",
+    "question": "Are hostel facilities available on campus and how do I apply?",
+    "variations": [
+      "Is hostel available?",
+      "Does your college have a hostel?",
+      "Are hostel facilities provided?",
+      "Can students stay in the college hostel?",
+      "How do I apply for college hostel accommodation?",
+      "Hostel room booking and allotment process"
+    ],
+    "keywords": ["hostel", "available", "accommodation", "dorm", "room", "allotment", "housing", "stay", "provided", "apply"],
+    "answer": "Sample campus policy: Yes, on-campus hostel accommodation is available for students. Newly admitted students can apply through the Residential Life tab on the Student Portal right after confirming admission, and rooms are allotted on a first-come, distance-priority basis."
+  },
+  {
+    "id": "hst-02",
+    "category": "Hostel Facilities",
+    "question": "What facilities are provided in the college hostels?",
+    "variations": [
+      "Hostel amenities like Wi-Fi, laundry, and mess",
+      "Are hostel rooms furnished and air-conditioned?",
+      "Dormitory room features and security"
+    ],
+    "keywords": ["facilities", "amenities", "wifi", "mess", "laundry", "furnished", "security", "room"],
+    "answer": "Sample campus profile: Hostels provide furnished single, twin, or triple-sharing rooms (study desk, bed, wardrobe), high-speed campus Wi-Fi, dining mess facilities, purified drinking water, common study lounges, laundry zones, 24/7 security, and on-call medical support."
+  },
+  {
+    "id": "hst-03",
+    "category": "Hostel Facilities",
+    "question": "What are the hostel fees and mess charges?",
+    "variations": [
+      "Cost of staying in the college hostel per year",
+      "Hostel rent and dining meal plan fees",
+      "Is mess fee included in hostel fee?"
+    ],
+    "keywords": ["hostel fee", "mess", "charges", "rent", "cost", "dining", "deposit"],
+    "answer": "Sample campus fee guide: Annual hostel charges vary by room occupancy and AC/non-AC preference, and are billed alongside a semester dining mess advance and a one-time refundable hostel security deposit."
+  },
+  {
+    "id": "hst-04",
+    "category": "Hostel Facilities",
+    "question": "What are the hostel curfew timings and visitor rules?",
+    "variations": [
+      "What are the hostel timings?",
+      "Hostel gate closing time and night-out pass",
+      "Can parents or friends visit the hostel?",
+      "Rules for leaving campus on weekends"
+    ],
+    "keywords": ["curfew", "timings", "gate", "visitors", "night out", "leave pass", "warden", "rules"],
+    "answer": "Sample campus policy: Residents must log entry/exit via campus ID cards and adhere to evening gate entry hours (typically 9:30 PM on weekdays and 10:30 PM on weekends). Overnight out-passes require digital approval from the Hostel Warden, and visitors are permitted only in designated reception lounges during daytime visiting hours."
+  },
+  {
+    "id": "hst-05",
+    "category": "Hostel Facilities",
+    "question": "Are separate hostels available for boys and girls?",
+    "variations": [
+      "Men's and women's hostel blocks on campus",
+      "Safety measures in girls hostel",
+      "Campus residential blocks"
+    ],
+    "keywords": ["boys", "girls", "men", "women", "separate", "warden", "safety", "blocks"],
+    "answer": "Sample campus profile: Yes, separate residential blocks are maintained for male and female students, each supervised by resident wardens, biometric/ID access controls, and round-the-clock security personnel."
+  },
+  {
+    "id": "hst-06",
+    "category": "Hostel Facilities",
+    "question": "What room sharing options are available in the hostel?",
+    "variations": [
+      "Are single-seater, double, or triple sharing rooms offered?",
+      "Can I choose AC or non-AC hostel rooms?",
+      "Room types in campus dormitories"
+    ],
+    "keywords": ["single", "double", "triple", "sharing", "ac", "non-ac", "room types"],
+    "answer": "Sample campus profile: Students can select between triple-sharing, twin-sharing, and limited single-occupancy rooms in both AC and non-AC wings depending on availability and year of study."
+  },
+  {
+    "id": "hst-07",
+    "category": "Hostel Facilities",
+    "question": "How is food quality and vegetarian/non-vegetarian menu handled in the hostel mess?",
+    "variations": [
+      "Hostel mess food menu and hygiene",
+      "Are Jain or special dietary meals available in the mess?",
+      "Mess committee and meal timings"
+    ],
+    "keywords": ["food", "mess", "vegetarian", "menu", "hygiene", "dietary", "meals"],
+    "answer": "Sample campus profile: The hostel dining hall serves four freshly prepared meals daily (breakfast, lunch, evening snacks, and dinner) with rotating vegetarian and optional non-vegetarian counters overseen by a student-faculty Mess Committee."
+  },
+  {
+    "id": "hst-08",
+    "category": "Hostel Facilities",
+    "question": "Can I choose my roommate or request a room change later?",
+    "variations": [
+      "How do roommate preferences work in the hostel?",
+      "Process to switch hostel rooms mid-semester",
+      "Roommate allocation policy"
+    ],
+    "keywords": ["roommate", "room change", "switch", "preference", "warden"],
+    "answer": "Sample campus policy: Mutual roommate preferences submitted during annual allotment are accommodated wherever feasible. Mid-semester room change requests due to valid academic or health reasons can be submitted to the Chief Warden."
+  },
+  {
+    "id": "hst-09",
+    "category": "Hostel Facilities",
+    "question": "Is power backup and high-speed Wi-Fi available in hostel rooms?",
+    "variations": [
+      "Is Wi-Fi available in hostel rooms?",
+      "Is wifi free in hostel?",
+      "Does the hostel have 24/7 electricity and internet?",
+      "Hostel Wi-Fi speed and router rules",
+      "Generator backup in dormitories"
+    ],
+    "keywords": ["power backup", "electricity", "wifi", "free", "internet", "generator", "24/7", "hostel"],
+    "answer": "Sample campus profile: All residential blocks are equipped with automated generator power backup and high-speed campus Wi-Fi coverage across rooms and common study lounges."
+  },
+  {
+    "id": "hst-10",
+    "category": "Hostel Facilities",
+    "question": "Are laundry and housekeeping services included in hostel life?",
+    "variations": [
+      "Washing machines and room cleaning in hostels",
+      "Who cleans the hostel rooms and washrooms?",
+      "Laundry facility for hostel residents"
+    ],
+    "keywords": ["laundry", "washing machine", "housekeeping", "cleaning", "ironing"],
+    "answer": "Sample campus profile: Common corridors and washrooms are sanitized daily by housekeeping staff, rooms are cleaned on a scheduled basis, and automated washing machines plus contracted laundry pickup services operate within each hostel block."
+  },
+  {
+    "id": "hst-11",
+    "category": "Hostel Facilities",
+    "question": "Are parents allowed to stay on campus temporarily during admission or convocation?",
+    "variations": [
+      "Guest house rooms for visiting parents",
+      "Can parents stay overnight near the hostel?",
+      "Campus guest accommodation booking"
+    ],
+    "keywords": ["parents", "guest house", "stay", "visiting", "overnight", "booking"],
+    "answer": "Sample campus policy: Parents and guardians cannot stay inside student hostel rooms, but the college maintains a Campus Guest House with modest rooms that can be reserved in advance through the Administration Office during admissions or convocation."
+  },
+  {
+    "id": "hst-12",
+    "category": "Hostel Facilities",
+    "question": "What electrical appliances are banned in hostel rooms?",
+    "variations": [
+      "Can I keep an electric kettle, iron, or heater in my dorm room?",
+      "Hostel fire safety rules for appliances",
+      "Prohibited items in campus hostels"
+    ],
+    "keywords": ["appliances", "kettle", "heater", "iron", "fire safety", "banned"],
+    "answer": "Sample campus policy: For electrical load and fire safety, high-wattage heating coils, immersion rods, induction stoves, and personal room heaters are prohibited inside sleeping rooms; approved ironing stations and hot water dispensers are provided in common utility areas."
+  },
+  {
+    "id": "hst-13",
+    "category": "Hostel Facilities",
+    "question": "Is hostel stay compulsory for first-year students?",
+    "variations": [
+      "Do outstation students have to stay in the college hostel?",
+      "Can students stay in PG or off-campus flats instead of hostel?",
+      "Day scholar vs hosteller policy"
+    ],
+    "keywords": ["compulsory", "day scholar", "outstation", "pg", "off-campus", "first year"],
+    "answer": "Sample campus policy: Hostel accommodation is optional rather than mandatory. Local residents and students who prefer verified off-campus housing may enroll as day scholars while remaining eligible for campus transport and dining passes."
+  },
+  {
+    "id": "lib-01",
+    "category": "Library",
+    "question": "What are the central library opening hours and timings?",
+    "variations": [
+      "What are the library timings?",
+      "Library timings on weekdays and weekends",
+      "Is the library open late during exams?",
+      "When can I visit the reading room?"
+    ],
+    "keywords": ["library", "hours", "timings", "open", "close", "reading room", "weekend", "exam"],
+    "answer": "Sample campus schedule: The Central Library operates Monday through Saturday from 8:00 AM to 9:00 PM and on Sundays from 10:00 AM to 5:00 PM, with extended midnight reading-room hours during university examination weeks."
+  },
+  {
+    "id": "lib-02",
+    "category": "Library",
+    "question": "How many books can a student borrow and for how long?",
+    "variations": [
+      "Library book borrowing limit and return period",
+      "How to renew issued library books?",
+      "Late fine for overdue library books"
+    ],
+    "keywords": ["borrow", "books", "limit", "issue", "return", "renew", "overdue", "fine"],
+    "answer": "Sample campus policy: Undergraduate students may borrow up to 4 books at a time for 14 days (up to 6 books for postgraduate students), with one online renewal allowed if no hold exists. Overdue returns incur a nominal daily fine per book."
+  },
+  {
+    "id": "lib-03",
+    "category": "Library",
+    "question": "Does the library provide access to digital journals and e-books?",
+    "variations": [
+      "Online databases like IEEE, ACM, and Springer access",
+      "Can I access the digital library from home?",
+      "Remote VPN login for e-resources"
+    ],
+    "keywords": ["digital", "e-books", "journals", "ieee", "acm", "online", "remote", "database", "vpn"],
+    "answer": "Sample campus resource: Yes, students and faculty have access to subscribed digital collections including IEEE Xplore, ACM Digital Library, SpringerLink, and e-book platforms on campus Wi-Fi as well as off-campus via institutional single sign-on."
+  },
+  {
+    "id": "lib-04",
+    "category": "Library",
+    "question": "How do I get a library membership card?",
+    "variations": [
+      "Activate my student ID for library borrowing",
+      "Register for central library access",
+      "What to do if I lose my library card?"
+    ],
+    "keywords": ["card", "membership", "student id", "activate", "register", "lost"],
+    "answer": "Sample campus policy: Your smart Student ID card automatically serves as your library card once activated at the Library Circulation Desk after enrollment. Report lost cards immediately to prevent unauthorized borrowing and request a replacement."
+  },
+  {
+    "id": "lib-05",
+    "category": "Library",
+    "question": "Are quiet study rooms and computer terminals available in the library?",
+    "variations": [
+      "Can students book group study pods in the library?",
+      "Computers, printing, and Wi-Fi in the library",
+      "Research cubicles and discussion rooms"
+    ],
+    "keywords": ["study room", "cubicle", "computer", "printing", "wifi", "quiet", "discussion"],
+    "answer": "Sample campus profile: The library features dedicated silent reading zones, reservable group discussion pods, research computer terminals with academic software, high-speed Wi-Fi, and self-service printing and scanning kiosks."
+  },
+  {
+    "id": "lib-06",
+    "category": "Library",
+    "question": "How do I search for book availability or reserve a book online?",
+    "variations": [
+      "Does the library have an online OPAC catalog?",
+      "Check if a textbook is currently in stock",
+      "Reserve a checked-out library book"
+    ],
+    "keywords": ["opac", "catalog", "availability", "reserve", "search", "textbook"],
+    "answer": "Sample campus resource: Students can search real-time shelf availability, call numbers, and reserve checked-out titles using the web-based Library OPAC portal linked on the Student Dashboard."
+  },
+  {
+    "id": "lib-07",
+    "category": "Library",
+    "question": "Does the library have a book bank scheme for full-semester textbooks?",
+    "variations": [
+      "Can I borrow semester textbooks for the whole term?",
+      "Book bank facility for students",
+      "Free textbook lending scheme"
+    ],
+    "keywords": ["book bank", "textbooks", "semester", "lending", "whole term"],
+    "answer": "Sample campus policy: Yes, the Library Book Bank allows enrolled students to borrow core semester textbooks for the entire semester duration, subject to returning the set after final examinations."
+  },
+  {
+    "id": "lib-08",
+    "category": "Library",
+    "question": "Are previous years' question papers and project reports available in the library?",
+    "variations": [
+      "Where can I find past semester exam papers?",
+      "Digital repository of senior thesis and question banks",
+      "Archive of old exam papers"
+    ],
+    "keywords": ["question papers", "previous years", "past papers", "thesis", "repository", "archive"],
+    "answer": "Sample campus resource: Yes, an archive of previous years' university question papers, model solutions, and archived capstone project reports is accessible through the Institutional Digital Repository on the Library Portal."
+  },
+  {
+    "id": "lib-09",
+    "category": "Library",
+    "question": "What happens if I damage or lose an issued library book?",
+    "variations": [
+      "Penalty for lost library textbook",
+      "How to replace a damaged library book?",
+      "Lost book replacement rules"
+    ],
+    "keywords": ["lost book", "damaged", "replace", "penalty", "fine"],
+    "answer": "Sample campus policy: If an issued book is lost or severely damaged, the borrower must replace it with a brand-new copy of the same or latest edition (plus a nominal processing charge) or pay the current replacement cost determined by the Librarian."
+  },
+  {
+    "id": "lib-10",
+    "category": "Library",
+    "question": "Can I bring my personal laptop and books into the library?",
+    "variations": [
+      "Are power sockets available for laptops in the reading room?",
+      "Personal book zone in the central library",
+      "Bag deposit counter outside the library"
+    ],
+    "keywords": ["personal laptop", "power sockets", "reading room", "personal books", "baggage"],
+    "answer": "Sample campus policy: Laptops, tablets, and study notebooks are welcome inside all reading halls, which feature desk power outlets and Wi-Fi. Large backpacks are stored at the monitored property counter near the entrance."
+  },
+  {
+    "id": "lib-11",
+    "category": "Library",
+    "question": "Are printing, photocopying, and scanning services available in the library?",
+    "variations": [
+      "Can students print notes inside the library?",
+      "Reprography and scanning charges",
+      "Where to photocopy study material on campus?"
+    ],
+    "keywords": ["printing", "photocopy", "scanning", "reprography", "notes"],
+    "answer": "Sample campus resource: Self-service printing, scanning, and staffed reprography stations operate near the library ground floor lobby at subsidized student rates."
+  },
+  {
+    "id": "lib-12",
+    "category": "Library",
+    "question": "Are reference books and magazines allowed to be taken home?",
+    "variations": [
+      "Can I borrow dictionaries, encyclopedias, or current periodicals?",
+      "Reference section borrowing rules",
+      "In-library reading only items"
+    ],
+    "keywords": ["reference books", "magazines", "periodicals", "borrow", "in-library"],
+    "answer": "Sample campus policy: Rare reference books, encyclopedias, bound journals, and current issues of magazines/newspapers are designated for in-library consultation only so all students can access them anytime."
+  },
+  {
+    "id": "tim-01",
+    "category": "College Timings",
+    "question": "What are the regular college hours and class timings?",
+    "variations": [
+      "What time does college start and end?",
+      "Daily lecture schedule and campus timings",
+      "College working hours for classes"
+    ],
+    "keywords": ["college timings", "hours", "start", "end", "schedule", "lectures", "daily"],
+    "answer": "Sample campus schedule: Regular academic classes typically run Monday through Friday from 9:00 AM to 4:30 PM (or 5:00 PM for extended laboratory sessions), divided into 50-minute or 60-minute lecture slots."
+  },
+  {
+    "id": "tim-02",
+    "category": "College Timings",
+    "question": "Are classes held on Saturdays or is it a five-day week?",
+    "variations": [
+      "Is Saturday a working day for students?",
+      "Weekend class schedule at the college",
+      "5-day vs 6-day college week"
+    ],
+    "keywords": ["saturday", "weekend", "five day", "working day", "holiday"],
+    "answer": "Sample campus schedule: Most undergraduate and postgraduate departments follow a five-day academic week (Monday to Friday), with select Saturdays reserved for remedial sessions, club workshops, placement drives, or administrative office hours."
+  },
+  {
+    "id": "tim-03",
+    "category": "College Timings",
+    "question": "When is the lunch break and short recess scheduled?",
+    "variations": [
+      "What time is lunch hour between classes?",
+      "Daily break timings in the timetable",
+      "How long is the lunch break?"
+    ],
+    "keywords": ["lunch break", "recess", "break", "timetable", "afternoon"],
+    "answer": "Sample campus schedule: A 45-to-60-minute lunch break is scheduled mid-day (typically between 12:30 PM and 1:30 PM, staggered slightly across departments to prevent cafeteria crowding), along with a short 10-minute morning break."
+  },
+  {
+    "id": "tim-04",
+    "category": "College Timings",
+    "question": "What are the administrative office and accounts counter timings?",
+    "variations": [
+      "When is the admin office open for student paperwork?",
+      "Accounts and registrar office working hours",
+      "Timing to collect certificates or bonafide letters"
+    ],
+    "keywords": ["administrative office", "accounts", "registrar", "office hours", "counter"],
+    "answer": "Sample campus schedule: Administrative offices, Student Services, and the Accounts Counter operate Monday to Friday from 9:30 AM to 5:00 PM (closed during 1:00 PM–1:45 PM lunch) and on select Saturdays from 9:30 AM to 1:30 PM."
+  },
+  {
+    "id": "tim-05",
+    "category": "College Timings",
+    "question": "How long is each semester and when are semester breaks scheduled?",
+    "variations": [
+      "Academic calendar dates for odd and even semesters",
+      "Summer and winter vacation duration",
+      "When does the academic session start?"
+    ],
+    "keywords": ["academic calendar", "semester", "vacation", "summer break", "winter break", "session"],
+    "answer": "Sample campus schedule: The Odd Semester typically runs from August to December followed by a 2-to-3-week winter break, while the Even Semester runs from January to May followed by a 6-to-8-week summer term for internships and break."
+  },
+  {
+    "id": "tim-06",
+    "category": "College Timings",
+    "question": "What are the campus gate opening and closing hours for visitors and day scholars?",
+    "variations": [
+      "How early can students enter campus in the morning?",
+      "Campus entry timings for day scholars",
+      "Security gate hours"
+    ],
+    "keywords": ["gate", "entry", "day scholars", "visitors", "morning", "evening"],
+    "answer": "Sample campus schedule: Main academic gates open at 7:00 AM for early library, lab, and sports access. Day scholars are expected to exit academic blocks by 7:30 PM unless holding approved lab or event passes."
+  },
+  {
+    "id": "tim-07",
+    "category": "College Timings",
+    "question": "What are the campus canteen and cafeteria operating hours?",
+    "variations": [
+      "When does the college cafeteria open and close?",
+      "Night canteen timings on campus",
+      "Food court schedule"
+    ],
+    "keywords": ["canteen", "cafeteria", "food court", "night canteen", "open", "close"],
+    "answer": "Sample campus schedule: The main Student Cafeteria operates from 8:00 AM to 8:00 PM daily, while a dedicated hostel night canteen serves light refreshments until 1:00 AM during semesters and exams."
+  },
+  {
+    "id": "tim-08",
+    "category": "College Timings",
+    "question": "Where can I check my daily class timetable and room numbers?",
+    "variations": [
+      "How do I view my semester section timetable?",
+      "Classroom and lab schedule on student portal",
+      "Check schedule changes or cancelled classes"
+    ],
+    "keywords": ["timetable", "classroom", "room number", "section", "portal", "schedule"],
+    "answer": "Sample campus policy: Individual section timetables, assigned lecture halls, and real-time room change notifications are published before each semester under the Timetable tab on the Student Portal."
+  },
+  {
+    "id": "tim-09",
+    "category": "College Timings",
+    "question": "What are the campus gymnasium and sports complex timings?",
+    "variations": [
+      "Morning and evening hours for college gym and courts",
+      "When can students use the basketball or badminton courts?",
+      "Sports facility schedule"
+    ],
+    "keywords": ["gym", "gymnasium", "sports complex", "courts", "morning", "evening"],
+    "answer": "Sample campus schedule: The fitness center and indoor/outdoor sports facilities are open in morning slots (6:00 AM to 8:30 AM) and evening slots (4:30 PM to 8:30 PM) with separate peak timings coordinated by the Sports Director."
+  },
+  {
+    "id": "tim-10",
+    "category": "College Timings",
+    "question": "Which public holidays does the college observe?",
+    "variations": [
+      "List of declared college holidays",
+      "Are classes cancelled on regional festivals and national holidays?",
+      "Academic holiday calendar"
+    ],
+    "keywords": ["holidays", "festivals", "national", "calendar", "closed"],
+    "answer": "Sample campus schedule: The college observes all gazetted national holidays and major regional festivals as listed in the annual Academic Holiday Calendar published on the Student Portal."
+  },
+  {
+    "id": "tim-11",
+    "category": "College Timings",
+    "question": "What are the campus medical clinic and dispensary timings?",
+    "variations": [
+      "When is the campus doctor available?",
+      "Infirmary and emergency medical hours",
+      "First-aid clinic schedule"
+    ],
+    "keywords": ["medical", "clinic", "doctor", "infirmary", "dispensary", "emergency"],
+    "answer": "Sample campus schedule: The Campus Health Center operates with an attending physician from 9:00 AM to 6:00 PM on weekdays, supplemented by a 24/7 nursing attendant and on-call ambulance service for hostel emergencies."
+  },
+  {
+    "id": "tim-12",
+    "category": "College Timings",
+    "question": "Are extra evening or weekend labs permitted for project work?",
+    "variations": [
+      "Can final-year students stay late for capstone projects?",
+      "Extended access to labs after college hours",
+      "Late evening permission in academic blocks"
+    ],
+    "keywords": ["extended", "late", "weekend", "project work", "after hours", "permission"],
+    "answer": "Sample campus policy: Project teams needing extended laboratory access after 5:00 PM or on weekends can obtain a digital Late-Hour Pass approved by their faculty guide and Lab In-Charge."
+  },
+  {
+    "id": "fac-01",
+    "category": "Faculty and Staff",
+    "question": "What are the qualifications and experience of the college faculty?",
+    "variations": [
+      "Are professors PhD holders and industry experienced?",
+      "Tell me about the teaching staff and faculty quality",
+      "Faculty credentials across departments"
+    ],
+    "keywords": ["faculty", "professors", "qualifications", "phd", "experience", "teachers", "staff"],
+    "answer": "Sample campus profile: Academic departments are staffed by PhD-qualified professors, research fellows, and experienced industry practitioners who combine classroom teaching with active funded research and student mentoring."
+  },
+  {
+    "id": "fac-02",
+    "category": "Faculty and Staff",
+    "question": "How can students meet faculty members outside class hours for doubts?",
+    "variations": [
+      "Do professors have fixed office hours for doubt clearing?",
+      "How to book an appointment with a faculty member?",
+      "Academic doubt resolution sessions"
+    ],
+    "keywords": ["office hours", "doubts", "meet", "appointment", "faculty", "guidance"],
+    "answer": "Sample campus policy: Every faculty member maintains dedicated weekly Student Consultation Hours posted outside their cabin and on the Learning Management System, during which students can drop in or schedule one-on-one doubt sessions."
+  },
+  {
+    "id": "fac-03",
+    "category": "Faculty and Staff",
+    "question": "How does the faculty mentor-mentee system work?",
+    "variations": [
+      "Will I be assigned a personal faculty advisor?",
+      "Role of class advisor and academic mentor",
+      "Who helps students with academic planning?"
+    ],
+    "keywords": ["mentor", "mentee", "advisor", "counseling", "faculty guide"],
+    "answer": "Sample campus policy: Upon enrollment, each student is paired with a Faculty Mentor (typically 15–20 students per mentor) who tracks academic progress, attendance, elective choices, and personal well-being throughout the degree."
+  },
+  {
+    "id": "fac-04",
+    "category": "Faculty and Staff",
+    "question": "Where can I find the faculty directory and staff email contacts?",
+    "variations": [
+      "How do I email my professor or HOD?",
+      "Department faculty contact list",
+      "Staff phone numbers and cabin locations"
+    ],
+    "keywords": ["directory", "email", "contact", "hod", "cabin", "staff list"],
+    "answer": "Sample campus resource: Complete faculty profiles, institutional email addresses, research interests, and cabin numbers are listed under each department's Faculty Directory on the college website and Student Portal."
+  },
+  {
+    "id": "fac-05",
+    "category": "Faculty and Staff",
+    "question": "What is the typical student-to-faculty ratio in classes and labs?",
+    "variations": [
+      "Average class size for lectures and practicals",
+      "How many students are in one section or lab batch?",
+      "Teacher-student ratio"
+    ],
+    "keywords": ["ratio", "class size", "batch", "section", "teacher-student"],
+    "answer": "Sample campus profile: The institution maintains an illustrative student-to-faculty ratio around 15:1 to 18:1 overall, with standard lecture sections of ~60 students and smaller laboratory batches of 20–25 students supervised by faculty and lab instructors."
+  },
+  {
+    "id": "fac-06",
+    "category": "Faculty and Staff",
+    "question": "Who should I contact for departmental academic issues or timetable concerns?",
+    "variations": [
+      "Role of Head of Department (HOD) vs Class Coordinator",
+      "Escalate a course or lab scheduling issue",
+      "Academic coordinator contact"
+    ],
+    "keywords": ["hod", "head of department", "coordinator", "escalate", "academic issue"],
+    "answer": "Sample campus policy: Routine classroom or course concerns should first be raised with the Course Instructor or Class Coordinator; unresolved scheduling or academic policy matters are addressed by the Head of Department (HOD)."
+  },
+  {
+    "id": "fac-07",
+    "category": "Faculty and Staff",
+    "question": "Can students collaborate with faculty on research papers and funded projects?",
+    "variations": [
+      "Undergraduate research opportunities with professors",
+      "How to join a faculty research lab?",
+      "Co-authoring papers with college staff"
+    ],
+    "keywords": ["research", "papers", "funded projects", "collaborate", "undergraduate research"],
+    "answer": "Sample campus profile: Yes, motivated undergraduate and postgraduate students can join faculty research groups in AI, IoT, robotics, renewable energy, or management analytics to co-author conference/journal papers and work on sponsored grants."
+  },
+  {
+    "id": "fac-08",
+    "category": "Faculty and Staff",
+    "question": "How do students request Letters of Recommendation (LOR) from professors?",
+    "variations": [
+      "Process to get recommendation letters for MS or MBA applications",
+      "LOR request guidelines from faculty",
+      "Who can issue academic reference letters?"
+    ],
+    "keywords": ["lor", "recommendation", "reference letter", "ms", "higher studies"],
+    "answer": "Sample campus policy: Students applying for graduate programs or fellowships should request Letters of Recommendation at least 3 weeks before deadlines, sharing their CV, transcript, and target university list with faculty who taught or mentored them."
+  },
+  {
+    "id": "fac-09",
+    "category": "Faculty and Staff",
+    "question": "Can students submit anonymous feedback on courses and teaching?",
+    "variations": [
+      "End-of-semester faculty feedback form",
+      "How does the college evaluate teaching quality?",
+      "Share suggestions about classroom instruction"
+    ],
+    "keywords": ["feedback", "anonymous", "evaluation", "teaching", "survey"],
+    "answer": "Sample campus policy: Yes, mid-semester and end-semester confidential course feedback surveys are conducted on the Student Portal, allowing students to rate instruction clarity, lab support, and syllabus pacing."
+  },
+  {
+    "id": "fac-10",
+    "category": "Faculty and Staff",
+    "question": "Are industry experts or visiting professors invited for guest lectures?",
+    "variations": [
+      "Guest seminars and workshops by industry practitioners",
+      "Visiting faculty courses",
+      "Adjunct professors on campus"
+    ],
+    "keywords": ["guest lecture", "visiting", "adjunct", "industry experts", "seminars"],
+    "answer": "Sample campus profile: Departments regularly host adjunct professors and senior industry engineers for specialized electives, technical seminars, and hands-on weekend workshops."
+  },
+  {
+    "id": "fac-11",
+    "category": "Faculty and Staff",
+    "question": "Who assists students inside technical laboratories and workshops?",
+    "variations": [
+      "Lab technicians and teaching assistants support",
+      "Staff available to help with equipment in labs",
+      "Lab safety supervisors"
+    ],
+    "keywords": ["lab technician", "teaching assistant", "staff", "equipment", "workshop"],
+    "answer": "Sample campus profile: Each laboratory is staffed with trained lab technicians and graduate teaching assistants alongside the course faculty to guide equipment handling, software setup, and safety compliance."
+  },
+  {
+    "id": "fac-12",
+    "category": "Faculty and Staff",
+    "question": "How can I reach the Registrar or Dean of Student Affairs?",
+    "variations": [
+      "Meet the Dean or Principal for official approvals",
+      "Appointment with administrative leadership",
+      "Registrar office contact"
+    ],
+    "keywords": ["registrar", "dean", "principal", "appointment", "leadership"],
+    "answer": "Sample campus policy: Appointments with the Registrar or Dean of Student Affairs can be requested via the Student Portal helpdesk or through the respective office executive assistant with a brief summary of the matter."
+  },
+  {
+    "id": "trn-01",
+    "category": "Transportation",
+    "question": "Are transportation facilities and college buses available?",
+    "variations": [
+      "Are transportation facilities available?",
+      "Does the college provide bus service for students?",
+      "College transport and shuttle availability",
+      "Can day scholars commute by college bus?"
+    ],
+    "keywords": ["transportation", "transport", "bus", "buses", "available", "commute", "shuttle", "facilities"],
+    "answer": "Sample campus service: Yes, the college operates a fleet of GPS-enabled buses covering major city zones and nearby suburbs for day scholars and staff, along with inter-block campus shuttles."
+  },
+  {
+    "id": "trn-02",
+    "category": "Transportation",
+    "question": "How do I apply for a college bus pass and check routes?",
+    "variations": [
+      "Steps to register for college transport",
+      "Where can I view bus stops and route maps?",
+      "Student bus pass application"
+    ],
+    "keywords": ["bus pass", "routes", "stops", "register", "apply", "map"],
+    "answer": "Sample campus policy: Students can view route maps, pickup points, and apply for a semester or annual bus pass under the Transport tab on the Student Portal prior to the start of classes."
+  },
+  {
+    "id": "trn-03",
+    "category": "Transportation",
+    "question": "What are the college transportation fees?",
+    "variations": [
+      "How much does the college bus pass cost per semester?",
+      "Distance-based bus fee structure",
+      "Transport charges for day scholars"
+    ],
+    "keywords": ["transport fee", "bus fee", "cost", "charges", "distance", "pass"],
+    "answer": "Sample campus fee guide: Transport fees are tiered by distance zone (typically billed per semester or academic year) and are optional for students who choose college bus routes."
+  },
+  {
+    "id": "trn-04",
+    "category": "Transportation",
+    "question": "What are the morning pickup and evening departure bus timings?",
+    "variations": [
+      "When do college buses leave campus in the evening?",
+      "Bus schedule for morning classes and late labs",
+      "Are there multiple evening bus trips?"
+    ],
+    "keywords": ["pickup", "departure", "bus timings", "schedule", "evening", "morning"],
+    "answer": "Sample campus schedule: Morning buses are timed to arrive on campus 15 minutes before the 9:00 AM session. Evening return buses typically depart in two waves—at 4:45 PM after regular classes and a late shuttle at 6:00 PM for lab and library users."
+  },
+  {
+    "id": "trn-05",
+    "category": "Transportation",
+    "question": "Is live GPS tracking available for college buses?",
+    "variations": [
+      "How can students and parents track bus location?",
+      "Bus tracking mobile app",
+      "Real-time arrival updates for campus transport"
+    ],
+    "keywords": ["gps", "tracking", "live", "app", "location", "arrival"],
+    "answer": "Sample campus service: Yes, every campus bus is equipped with a GPS transponder integrated with the Campus Companion app so students can monitor live vehicle location and estimated stop arrival times."
+  },
+  {
+    "id": "trn-06",
+    "category": "Transportation",
+    "question": "Are college buses air-conditioned and equipped with safety measures?",
+    "variations": [
+      "Safety features on student transport buses",
+      "Are AC buses available?",
+      "CCTV and first aid in college buses"
+    ],
+    "keywords": ["ac", "air-conditioned", "safety", "cctv", "first aid", "attendant"],
+    "answer": "Sample campus profile: The transport fleet includes AC and non-AC coaches fitted with speed governors, CCTV cameras, fire extinguishers, first-aid kits, and designated transport supervisors."
+  },
+  {
+    "id": "trn-07",
+    "category": "Transportation",
+    "question": "Is parking available on campus for student bikes and cars?",
+    "variations": [
+      "Where do I park my bike or car on campus?",
+      "Can students bring two-wheelers or cars to college?",
+      "Vehicle parking permit and sticker rules",
+      "Student parking lot location"
+    ],
+    "keywords": ["parking", "park", "bike", "car", "two-wheeler", "vehicle", "permit", "sticker"],
+    "answer": "Sample campus policy: Dedicated shaded parking zones for bicycles, two-wheelers, and student cars are available near the main gate. Students must register their vehicle RC and license to obtain a campus parking sticker and wear helmets inside campus."
+  },
+  {
+    "id": "trn-08",
+    "category": "Transportation",
+    "question": "How is the campus connected to public metro, railway, and city bus stations?",
+    "variations": [
+      "Nearest railway station and metro stop to the college",
+      "Public transport connectivity to campus",
+      "Shuttle from metro station to college gate"
+    ],
+    "keywords": ["metro", "railway", "public transport", "station", "connectivity", "shuttle"],
+    "answer": "Sample campus profile: A frequent campus feeder shuttle connects the main gate with the nearest public transit hub and metro/railway junction during morning and evening peak hours."
+  },
+  {
+    "id": "trn-09",
+    "category": "Transportation",
+    "question": "Can I cancel my bus pass or change my pickup stop mid-semester?",
+    "variations": [
+      "How to update my bus route after shifting residence?",
+      "Transport pass cancellation and refund",
+      "Change bus stop request"
+    ],
+    "keywords": ["cancel", "change stop", "route change", "residence", "bus pass"],
+    "answer": "Sample campus policy: Route or stop change requests due to a change of residence can be submitted to the Transport Office along with address proof, subject to seat availability on the requested bus."
+  },
+  {
+    "id": "trn-10",
+    "category": "Transportation",
+    "question": "Are bicycles or e-scooters available for moving inside the campus?",
+    "variations": [
+      "Campus bike-sharing or e-cart facility",
+      "How do students travel between distant campus blocks?",
+      "Accessibility carts for injured students"
+    ],
+    "keywords": ["bicycle", "bike sharing", "e-cart", "internal shuttle", "campus travel"],
+    "answer": "Sample campus service: Pedal-bike racks, internal electric campus buggies for accessibility support, and pedestrian walkways link the academic blocks, hostels, sports fields, and central library."
+  },
+  {
+    "id": "trn-11",
+    "category": "Transportation",
+    "question": "Are buses scheduled during semester examinations when timings differ?",
+    "variations": [
+      "Exam-day bus schedule",
+      "Do college buses run for afternoon exam sessions?",
+      "Transport availability during exams"
+    ],
+    "keywords": ["exam", "bus schedule", "afternoon", "examination", "transport"],
+    "answer": "Sample campus schedule: Yes, the Transport Office publishes a revised exam-week bus timetable aligned with morning and afternoon examination shifts so pass-holders can commute reliably."
+  },
+  {
+    "id": "trn-12",
+    "category": "Transportation",
+    "question": "Who do I contact if I forget something on a college bus or face a bus delay?",
+    "variations": [
+      "Transport coordinator helpline number",
+      "Lost and found in campus buses",
+      "Report bus breakdown or route issue"
+    ],
+    "keywords": ["helpline", "lost and found", "delay", "transport office", "driver"],
+    "answer": "Sample campus service: Contact the Transport Control Desk listed on the Student Portal and bus pass card; lost items found by drivers are logged at the Transport Office Lost & Found counter."
+  },
+  {
+    "id": "lab-01",
+    "category": "Laboratories",
+    "question": "What computer and engineering laboratories are available on campus?",
+    "variations": [
+      "Tell me about the college labs and equipment",
+      "Are there dedicated AI, networking, and electronics labs?",
+      "List of laboratories in the college"
+    ],
+    "keywords": ["laboratories", "labs", "computer lab", "ai", "electronics", "mechanical", "equipment"],
+    "answer": "Sample campus profile: Campus facilities include high-performance Computing & AI/ML Labs, Cloud & Cybersecurity Labs, Electronics/VLSI and Robotics Labs, Mechanical CAD/CAM & Fluid Mechanics Workshops, Physics/Chemistry Labs, and Language Communication Studios."
+  },
+  {
+    "id": "lab-02",
+    "category": "Laboratories",
+    "question": "What software tools and hardware specs are in the computer labs?",
+    "variations": [
+      "Do computer labs have GPUs for machine learning?",
+      "Licensed software installed in college systems",
+      "System configuration in CS labs"
+    ],
+    "keywords": ["software", "gpu", "hardware", "specs", "matlab", "python", "linux", "cad"],
+    "answer": "Sample campus profile: Computing labs feature multi-core workstations with dual-boot Linux/Windows environments, dedicated GPU nodes for deep learning coursework, and licensed tools including MATLAB, AutoCAD, SolidWorks, IntelliJ, VS Code, and cloud sandbox credits."
+  },
+  {
+    "id": "lab-03",
+    "category": "Laboratories",
+    "question": "Can students access laboratories outside scheduled class hours for projects?",
+    "variations": [
+      "Open lab hours for coding and hardware prototyping",
+      "Can I use lab computers when I have a free period?",
+      "Weekend access to research labs"
+    ],
+    "keywords": ["open lab", "free period", "project", "prototyping", "access", "after hours"],
+    "answer": "Sample campus policy: Designated open-access computing labs and Maker Space stations remain accessible to students during free periods and extended evening hours upon scanning their Student ID card."
+  },
+  {
+    "id": "lab-04",
+    "category": "Laboratories",
+    "question": "Are lab coats and safety gear required in science and workshop labs?",
+    "variations": [
+      "Dress code and safety rules for chemistry and mechanical workshops",
+      "Do I need a lab apron and closed-toe shoes?",
+      "Laboratory safety guidelines"
+    ],
+    "keywords": ["lab coat", "apron", "safety", "shoes", "goggles", "workshop", "chemistry"],
+    "answer": "Sample campus policy: Yes, students must wear white cotton lab coats in Chemistry/Biotech labs, workshop aprons and closed-toe shoes in Mechanical/Electrical workshops, and protective goggles or gloves during active experiments."
+  },
+  {
+    "id": "lab-05",
+    "category": "Laboratories",
+    "question": "Do students need to bring their own laptops or are lab PCs provided?",
+    "variations": [
+      "Can I use college computers for coding assignments?",
+      "Are lab workstations assigned one-to-one per student?",
+      "Laptop requirement for engineering students"
+    ],
+    "keywords": ["laptop", "pc", "workstation", "one-to-one", "coding", "provided"],
+    "answer": "Sample campus policy: Every student receives an individual workstation during scheduled computer lab sessions. Having a personal laptop is helpful for hostel and library project work, though not strictly mandatory for completing coursework."
+  },
+  {
+    "id": "lab-06",
+    "category": "Laboratories",
+    "question": "Is there an IoT, Robotics, or 3D printing Maker Space on campus?",
+    "variations": [
+      "Where can students build hardware prototypes and Arduino projects?",
+      "3D printer and fabrication lab access",
+      "Robotics and drone lab facilities"
+    ],
+    "keywords": ["iot", "robotics", "3d printing", "maker space", "arduino", "prototype", "fabrication"],
+    "answer": "Sample campus profile: The Innovation & Maker Space houses 3D printers, laser cutters, oscilloscopes, Arduino/Raspberry Pi kits, and robotics testbeds where student teams can prototype hackathon and capstone hardware."
+  },
+  {
+    "id": "lab-07",
+    "category": "Laboratories",
+    "question": "What happens if laboratory equipment or glassware breaks accidentally?",
+    "variations": [
+      "Lab breakage fee policy",
+      "Who pays if a sensor or beaker breaks during an experiment?",
+      "Equipment damage guidelines in labs"
+    ],
+    "keywords": ["breakage", "equipment", "glassware", "damaged", "fee", "experiment"],
+    "answer": "Sample campus policy: Minor routine wear and accidental glassware breakage are logged with the Lab Technician; intentional misuse or avoidable damage due to negligence is billed at actual replacement value during semester No-Dues clearance."
+  },
+  {
+    "id": "lab-08",
+    "category": "Laboratories",
+    "question": "How are lab manuals and practical journals managed?",
+    "variations": [
+      "Are lab manuals provided digitally or in print?",
+      "Practical record submission guidelines",
+      "Where do I get lab experiment sheets?"
+    ],
+    "keywords": ["lab manual", "journal", "practical record", "experiment", "submission"],
+    "answer": "Sample campus policy: Standardized lab manuals and experiment templates are uploaded on the Learning Management System at the start of the semester, and students maintain weekly signed lab records or digital code repositories for assessment."
+  },
+  {
+    "id": "lab-09",
+    "category": "Laboratories",
+    "question": "Is high-speed internet available inside all campus laboratories?",
+    "variations": [
+      "Wired Ethernet and Wi-Fi connectivity in labs",
+      "Can students download datasets and packages in computer labs?",
+      "Lab network access"
+    ],
+    "keywords": ["internet", "ethernet", "wifi", "network", "datasets", "bandwidth"],
+    "answer": "Sample campus profile: All computing and research laboratories are wired with high-speed fiber Ethernet alongside campus Wi-Fi, with academic firewall profiles supporting Git, package registries, and research datasets."
+  },
+  {
+    "id": "lab-10",
+    "category": "Laboratories",
+    "question": "Are communication and language labs part of the curriculum?",
+    "variations": [
+      "English speaking and presentation skills lab",
+      "Soft skills and interview preparation lab",
+      "Language laboratory facilities"
+    ],
+    "keywords": ["language lab", "communication", "english", "speaking", "presentation", "soft skills"],
+    "answer": "Sample campus profile: Yes, first- and second-year students complete interactive modules in the Digital Language & Communication Lab focusing on technical writing, pronunciation, presentation delivery, and group discussion readiness."
+  },
+  {
+    "id": "lab-11",
+    "category": "Laboratories",
+    "question": "Can students borrow electronic components or sensors for capstone projects?",
+    "variations": [
+      "Issue hardware kits from the electronics lab",
+      "Component lending for final-year projects",
+      "Lab inventory checkout rules"
+    ],
+    "keywords": ["components", "sensors", "borrow", "issue", "kits", "capstone"],
+    "answer": "Sample campus policy: Students working on approved mini-projects or final-year capstones may issue microcontrollers, sensors, and testing kits from the departmental lab store against their Student ID and faculty supervisor signature."
+  },
+  {
+    "id": "lab-12",
+    "category": "Laboratories",
+    "question": "Are industry-sponsored centers of excellence available on campus?",
+    "variations": [
+      "Partner labs with tech companies like AWS, Cisco, or Bosch",
+      "Industry certification labs in college",
+      "Specialized training centers"
+    ],
+    "keywords": ["center of excellence", "industry", "aws", "cisco", "training", "partner lab"],
+    "answer": "Sample campus profile: Dedicated Industry Labs and Centers of Excellence support hands-on certification tracks in cloud architecture, enterprise networking, industrial automation, and embedded systems."
+  },
+  {
+    "id": "evt-01",
+    "category": "Events and Activities",
+    "question": "What annual cultural and technical fests does the college organize?",
+    "variations": [
+      "Tell me about college fests and annual events",
+      "Are hackathons and cultural festivals held on campus?",
+      "Major student events during the year"
+    ],
+    "keywords": ["fests", "cultural", "technical", "hackathon", "events", "annual", "festival"],
+    "answer": "Sample campus life: Each academic year features flagship student-run festivals including an annual Technical Fest (hackathons, coding contests, robotics challenges), a Cultural Fest (music, dance, theater, literary events), and an inter-college Sports Meet."
+  },
+  {
+    "id": "evt-02",
+    "category": "Events and Activities",
+    "question": "What student clubs and technical societies can I join?",
+    "variations": [
+      "List of coding, robotics, drama, and music clubs",
+      "How do clubs recruit first-year students?",
+      "Extracurricular societies on campus"
+    ],
+    "keywords": ["clubs", "societies", "coding", "robotics", "drama", "music", "join", "extracurricular"],
+    "answer": "Sample campus life: Active student-led chapters span Competitive Coding, AI/Data Science, Robotics, Cyber Security, Photography, Debate & Literary Society, Music & Dance, Drama, NSS, and Entrepreneurship Cell—with club fairs held every August."
+  },
+  {
+    "id": "evt-03",
+    "category": "Events and Activities",
+    "question": "How do students register for hackathons, workshops, and seminars?",
+    "variations": [
+      "Where are upcoming campus events announced?",
+      "Sign up for guest talks and coding competitions",
+      "Campus event calendar"
+    ],
+    "keywords": ["register", "hackathon", "workshops", "seminars", "events", "announcements"],
+    "answer": "Sample campus life: All upcoming club workshops, hackathons, and guest seminars are published on the Campus Events board and institutional email digest, with one-click online registration links."
+  },
+  {
+    "id": "evt-04",
+    "category": "Events and Activities",
+    "question": "What sports facilities and tournaments are available?",
+    "variations": [
+      "Are there any sports facilities on campus?",
+      "Does the college have cricket, football, basketball, and indoor games?",
+      "Inter-college sports competitions and coaching",
+      "Campus athletic facilities"
+    ],
+    "keywords": ["sports", "facilities", "cricket", "football", "basketball", "badminton", "tournaments", "athletics"],
+    "answer": "Sample campus profile: Facilities include a full-size cricket/football ground, floodlit basketball and volleyball courts, indoor badminton and table tennis halls, chess/carrom zones, and coached college teams competing in inter-university meets."
+  },
+  {
+    "id": "evt-05",
+    "category": "Events and Activities",
+    "question": "Can students start a new club or organize an event on campus?",
+    "variations": [
+      "How to propose a new student society?",
+      "Approval process for student-led workshops",
+      "Funding for student club activities"
+    ],
+    "keywords": ["start club", "propose", "organize", "approval", "student council", "funding"],
+    "answer": "Sample campus policy: Groups of 15 or more interested students with a faculty advisor may submit a Club Charter proposal to the Student Affairs Council to launch a new recognized society and request annual activity budgets."
+  },
+  {
+    "id": "evt-06",
+    "category": "Events and Activities",
+    "question": "Are NSS, NCC, or community outreach programs offered?",
+    "variations": [
+      "Social service and volunteering clubs on campus",
+      "How to enroll in NSS or NCC?",
+      "Community service initiatives for students"
+    ],
+    "keywords": ["nss", "ncc", "volunteering", "community", "social service", "outreach"],
+    "answer": "Sample campus life: Active National Service Scheme (NSS) and community outreach units organize blood donation camps, rural digital literacy drives, sustainability clean-ups, and environmental awareness campaigns."
+  },
+  {
+    "id": "evt-07",
+    "category": "Events and Activities",
+    "question": "Are students funded to attend external hackathons or conferences?",
+    "variations": [
+      "Travel grant for presenting research papers or winning hackathons",
+      "Reimbursement for inter-college competitions",
+      "Financial support for student teams"
+    ],
+    "keywords": ["travel grant", "reimbursement", "conference", "external hackathon", "funding"],
+    "answer": "Sample campus policy: Student teams representing the college at national finals (such as Smart India Hackathon or IEEE/ACM conferences) may apply through their department for partial travel and registration fee reimbursement."
+  },
+  {
+    "id": "evt-08",
+    "category": "Events and Activities",
+    "question": "How is the Student Council elected and what does it do?",
+    "variations": [
+      "Student leadership and representative body",
+      "Role of Student Council in campus governance",
+      "Join the student activity board"
+    ],
+    "keywords": ["student council", "elections", "leadership", "representative", "governance"],
+    "answer": "Sample campus profile: The Student Council comprises elected class representatives and club secretaries who collaborate with the Dean of Student Affairs on fest budgets, hostel/mess feedback, and campus welfare initiatives."
+  },
+  {
+    "id": "evt-09",
+    "category": "Events and Activities",
+    "question": "Is there an auditorium or amphitheater for college events?",
+    "variations": [
+      "Capacity of the main auditorium and seminar halls",
+      "Venues for cultural shows and conferences",
+      "Book seminar hall for club event"
+    ],
+    "keywords": ["auditorium", "amphitheater", "seminar hall", "venue", "conference"],
+    "answer": "Sample campus profile: The campus includes a central air-conditioned Auditorium with audio-visual projection, an open-air amphitheater for cultural evenings, and multiple department seminar halls."
+  },
+  {
+    "id": "evt-10",
+    "category": "Events and Activities",
+    "question": "Are students given certificates for participating in events and volunteering?",
+    "variations": [
+      "Activity points and participation certificates for fests",
+      "Do extracurricular events count toward activity credits?",
+      "Digital certificates for workshops"
+    ],
+    "keywords": ["certificates", "activity points", "participation", "volunteering", "credits"],
+    "answer": "Sample campus policy: Verified digital participation and merit certificates are issued for official workshops, hackathons, and organizing committees, which also contribute toward mandatory student activity points."
+  },
+  {
+    "id": "evt-11",
+    "category": "Events and Activities",
+    "question": "Is there a campus freshers' welcome and annual convocation ceremony?",
+    "variations": [
+      "Freshers party and orientation celebrations",
+      "When is graduation convocation held?",
+      "Farewell and welcome events"
+    ],
+    "keywords": ["freshers", "convocation", "graduation", "orientation", "farewell"],
+    "answer": "Sample campus life: Each academic year begins with an official Freshers' Orientation & Cultural Welcome in August and culminates in the Annual Convocation Ceremony celebrating graduating cohorts."
+  },
+  {
+    "id": "evt-12",
+    "category": "Events and Activities",
+    "question": "Are student chapters like IEEE, ACM, or GDSC active on campus?",
+    "variations": [
+      "International technical student chapters in college",
+      "Join IEEE or ACM student branch",
+      "Developer clubs on campus"
+    ],
+    "keywords": ["ieee", "acm", "gdsc", "student chapter", "developer club", "technical society"],
+    "answer": "Sample campus life: Yes, recognized technical student chapters such as IEEE, ACM, and developer community groups conduct weekly peer-learning sessions, coding contests, and open-source sprints."
+  },
+  {
+    "id": "sup-01",
+    "category": "Student Support",
+    "question": "Does the college provide mental health counseling and wellness support?",
+    "variations": [
+      "Is there a student counselor on campus?",
+      "Confidential emotional and stress counseling for students",
+      "Mental health helpline at college"
+    ],
+    "keywords": ["counseling", "counselling", "mental health", "wellness", "psychologist", "stress", "confidential"],
+    "answer": "Sample campus service: Yes, a full-time professional Student Counselor provides free, confidential one-on-one counseling sessions for academic stress, career anxiety, adjustment challenges, and personal well-being."
+  },
+  {
+    "id": "sup-02",
+    "category": "Student Support",
+    "question": "What is the anti-ragging policy and how can students report harassment?",
+    "variations": [
+      "Is the campus ragging-free?",
+      "Anti-ragging helpline and complaint procedure",
+      "Zero tolerance policy for bullying or ragging"
+    ],
+    "keywords": ["anti-ragging", "ragging", "harassment", "bullying", "helpline", "complaint", "safety"],
+    "answer": "Sample campus policy: The institution enforces a strict zero-tolerance anti-ragging policy in accordance with statutory regulations. A 24/7 Anti-Ragging Helpline, campus squad, and anonymous portal reporting ensure immediate investigation and disciplinary action."
+  },
+  {
+    "id": "sup-03",
+    "category": "Student Support",
+    "question": "How do students submit grievances or complaints?",
+    "variations": [
+      "Student grievance redressal cell process",
+      "Where to report an issue with facilities or administration?",
+      "Online complaint portal for students"
+    ],
+    "keywords": ["grievance", "complaint", "redressal", "report", "issue", "portal"],
+    "answer": "Sample campus policy: Students can log academic, hostel, or administrative grievances transparently via the Grievance Redressal tab on the Student Portal or escalate unresolved matters to the Ombudsperson / Grievance Committee."
+  },
+  {
+    "id": "sup-04",
+    "category": "Student Support",
+    "question": "What medical and emergency healthcare facilities are available for students?",
+    "variations": [
+      "Campus clinic, first aid, and hospital tie-ups",
+      "What happens if a student falls sick in college or hostel?",
+      "Ambulance and health insurance support"
+    ],
+    "keywords": ["medical", "healthcare", "clinic", "hospital", "ambulance", "sick", "emergency"],
+    "answer": "Sample campus service: The Campus Health Center provides primary care, first aid, and basic medicines free to students, backed by an on-call ambulance and cashless emergency tie-ups with nearby multi-specialty hospitals."
+  },
+  {
+    "id": "sup-05",
+    "category": "Student Support",
+    "question": "How do I get a bonafide certificate or character certificate?",
+    "variations": [
+      "Apply for bonafide letter for passport, visa, or internship",
+      "Download student enrollment verification letter",
+      "Who issues character and conduct certificates?"
+    ],
+    "keywords": ["bonafide", "character certificate", "passport", "visa", "verification", "letter"],
+    "answer": "Sample campus policy: Students can request bonafide, fee-structure, or character certificates digitally under the Certificates section of the Student Portal; verified letters are typically issued within 2 working days."
+  },
+  {
+    "id": "sup-06",
+    "category": "Student Support",
+    "question": "Who helps with Student ID cards, email accounts, and portal login issues?",
+    "variations": [
+      "Reset my college email or ERP password",
+      "Lost student ID card replacement process",
+      "Campus IT helpdesk contact"
+    ],
+    "keywords": ["it helpdesk", "id card", "password", "reset", "email", "portal", "login"],
+    "answer": "Sample campus service: The Campus IT Helpdesk resolves institutional email, Wi-Fi, and Student Portal login issues, while duplicate ID cards can be requested through Student Services after logging a lost-card report."
+  },
+  {
+    "id": "sup-07",
+    "category": "Student Support",
+    "question": "What accessibility and disability support services are offered?",
+    "variations": [
+      "Facilities for differently-abled or PwD students",
+      "Are ramps, lifts, and extra exam time provided?",
+      "Assistive support on campus"
+    ],
+    "keywords": ["accessibility", "disability", "pwd", "ramps", "lifts", "scribe", "extra time"],
+    "answer": "Sample campus policy: Academic buildings include elevators, ramps, and accessible restrooms. Eligible students with documented disabilities receive exam accommodations such as extra writing time, scribes, and ground-floor seating."
+  },
+  {
+    "id": "sup-08",
+    "category": "Student Support",
+    "question": "Are banking, ATM, and stationery facilities available inside the campus?",
+    "variations": [
+      "Is there an ATM or bank branch on campus?",
+      "Where can students buy notebooks, lab manuals, and pens?",
+      "Campus convenience store"
+    ],
+    "keywords": ["atm", "bank", "stationery", "store", "notebooks", "convenience"],
+    "answer": "Sample campus profile: An on-campus ATM kiosk, student convenience & stationery store, and postal/courier desk operate near the central plaza for everyday student needs."
+  },
+  {
+    "id": "sup-09",
+    "category": "Student Support",
+    "question": "Is there an Internal Complaints Committee (ICC) for women's safety and gender equity?",
+    "variations": [
+      "Women's cell and workplace/campus safety support",
+      "Contact the Internal Complaints Committee",
+      "Gender sensitization and safety helpline"
+    ],
+    "keywords": ["icc", "women safety", "gender", "complaints committee", "equity", "helpline"],
+    "answer": "Sample campus policy: Yes, a statutory Internal Complaints Committee (ICC) and Women's Empowerment Cell operate confidentially to uphold campus safety, conduct awareness programs, and address any gender-based complaints promptly."
+  },
+  {
+    "id": "sup-10",
+    "category": "Student Support",
+    "question": "How is campus Wi-Fi accessed on laptops and smartphones?",
+    "variations": [
+      "Is Wi-Fi available on campus?",
+      "Steps to connect to the college Wi-Fi network",
+      "Register device MAC address for campus internet",
+      "Wi-Fi login credentials for students"
+    ],
+    "keywords": ["wifi", "available", "campus", "connect", "internet", "credentials", "laptop", "smartphone"],
+    "answer": "Sample campus service: Connect to the campus wireless network using your institutional email ID and portal password; students can register up to three personal devices through the Campus Network portal."
+  },
+  {
+    "id": "sup-11",
+    "category": "Student Support",
+    "question": "Where is the campus Lost and Found desk located?",
+    "variations": [
+      "I lost my wallet, phone, or ID card in college",
+      "How to claim found items on campus?",
+      "Security office lost property desk"
+    ],
+    "keywords": ["lost and found", "lost", "wallet", "phone", "security office", "claim"],
+    "answer": "Sample campus service: Unclaimed belongings found in classrooms, libraries, or grounds are deposited at the Central Security & Lost-and-Found Desk near the Admin Block, where students can verify ownership and reclaim items."
+  },
+  {
+    "id": "sup-12",
+    "category": "Student Support",
+    "question": "Is there an International Student Cell for visa and cultural support?",
+    "variations": [
+      "Support services for foreign and exchange students",
+      "FRRO registration and housing help for international students",
+      "International student advisor"
+    ],
+    "keywords": ["international student", "visa", "frro", "exchange", "foreign", "advisor"],
+    "answer": "Sample campus service: The International Student Cell assists visiting and full-time international students with FRRO registration guidance, airport pickup orientation, hostel onboarding, and cultural integration."
+  },
+  {
+    "id": "adm-14",
+    "category": "Admissions",
+    "question": "Is there a management quota or spot round for vacant admission seats?",
+    "variations": [
+      "How does spot round admission work?",
+      "Are vacant seats filled after regular counseling?",
+      "Direct admission through spot counseling"
+    ],
+    "keywords": ["spot round", "vacant seats", "management quota", "direct admission", "counseling"],
+    "answer": "Sample campus policy: Any seats remaining unfilled after regular counseling rounds are announced on the Admissions Portal for a transparent Spot Counseling Round, where eligible candidates are allotted seats strictly by merit."
+  },
+  {
+    "id": "crs-14",
+    "category": "Courses and Departments",
+    "question": "What is the grading scale and minimum CGPA required to graduate?",
+    "variations": [
+      "Minimum credits and CGPA to earn a degree",
+      "Graduation requirements across departments",
+      "How are letter grades mapped to grade points?"
+    ],
+    "keywords": ["grading scale", "cgpa", "graduate", "letter grade", "degree requirements"],
+    "answer": "Sample campus policy: Courses are graded on a 10-point letter grade scale (O/A+ down to F). Students must clear all mandatory core, elective, lab, and project credits with zero unresolved backlogs and maintain the minimum qualifying CGPA (typically 5.0) to graduate."
+  },
+  {
+    "id": "elg-13",
+    "category": "Eligibility",
+    "question": "Are international or foreign board qualifications like IB and Cambridge A-Levels eligible?",
+    "variations": [
+      "Can IB Diploma or IGCSE A-Level students apply?",
+      "Equivalence certificate for foreign high school boards",
+      "Eligibility for overseas school graduates"
+    ],
+    "keywords": ["ib", "cambridge", "a-levels", "foreign board", "equivalence", "eligibility"],
+    "answer": "Sample campus policy: Yes, students completing IB Diploma, Cambridge A-Levels, or accredited foreign secondary diplomas are eligible upon submitting an Association of Indian Universities (AIU) or institutional equivalence certificate."
+  },
+  {
+    "id": "fee-14",
+    "category": "Fee Structure",
+    "question": "Are hostel and transport fees included in the tuition fee?",
+    "variations": [
+      "Does tuition cover hostel stay and college bus?",
+      "Separate billing for academic fees vs hostel and bus",
+      "Total cost including accommodation and transport"
+    ],
+    "keywords": ["included", "tuition", "hostel fee", "transport fee", "separate"],
+    "answer": "Sample campus fee guide: Academic tuition fees cover instruction, exams, and library/lab access, whereas hostel accommodation, mess dining, and campus bus transport are optional services billed separately based on student enrollment."
+  },
+  {
+    "id": "exm-14",
+    "category": "Examinations",
+    "question": "Are mid-semester internal marks shared with students before finals?",
+    "variations": [
+      "When are sessional and internal assessment marks published?",
+      "Check mid-term test scores on portal",
+      "Can I review internal marks before final exams?"
+    ],
+    "keywords": ["internal marks", "sessional", "mid-term", "published", "review"],
+    "answer": "Sample campus policy: Yes, instructors publish internal assessment, quiz, and mid-term marks on the Student Portal prior to end-semester examinations so students can verify accuracy and resolve any totaling discrepancies."
+  },
+  {
+    "id": "att-13",
+    "category": "Attendance",
+    "question": "How can I calculate how many classes I can miss safely while staying above 75%?",
+    "variations": [
+      "Attendance calculator on student portal",
+      "Track safe leave margin for 75 percent rule",
+      "Check remaining lectures in a semester"
+    ],
+    "keywords": ["calculate", "75%", "attendance calculator", "classes", "margin"],
+    "answer": "Sample campus resource: The Student Portal's Attendance Analytics view displays classes attended, total classes conducted, current percentage, and an estimate of remaining sessions to help students plan responsibly above the 75% threshold."
+  },
+  {
+    "id": "lib-13",
+    "category": "Library",
+    "question": "Can students recommend new textbooks or reference titles for the library?",
+    "variations": [
+      "Request the library to purchase a new book",
+      "Book suggestion form for students and faculty",
+      "Library acquisition request"
+    ],
+    "keywords": ["recommend", "purchase", "new book", "suggestion", "acquisition", "library"],
+    "answer": "Sample campus policy: Yes, students and faculty can submit title, author, and ISBN recommendations through the Library Acquisition Request form on the portal for review by the Departmental Library Committee."
+  },
+  {
+    "id": "tim-13",
+    "category": "College Timings",
+    "question": "Are evening or part-time classes offered for working professionals?",
+    "variations": [
+      "Weekend MBA or evening diploma class timings",
+      "Part-time class schedule",
+      "Executive program timings"
+    ],
+    "keywords": ["evening", "part-time", "working professionals", "weekend", "executive"],
+    "answer": "Sample campus schedule: Standard undergraduate degrees operate exclusively in full-time daytime shifts, while select executive certification or postgraduate weekend tracks (when offered) run on evenings and Saturdays."
+  },
+  {
+    "id": "fac-13",
+    "category": "Faculty and Staff",
+    "question": "How are students assigned capstone project and thesis supervisors?",
+    "variations": [
+      "Choose a faculty guide for final-year project",
+      "Project mentor allocation process",
+      "Thesis supervisor assignment"
+    ],
+    "keywords": ["supervisor", "guide", "capstone", "thesis", "final year project", "faculty"],
+    "answer": "Sample campus policy: Ahead of the final-year capstone or thesis semester, students submit topic preferences and faculty research areas on the Academic Portal, and project guides are allocated based on domain alignment and mentor capacity."
+  },
+  {
+    "id": "trn-13",
+    "category": "Transportation",
+    "question": "Do college buses operate for industrial visits and field trips?",
+    "variations": [
+      "Transport arranged for departmental industrial tours",
+      "College bus support for off-campus competitions and visits",
+      "Field trip transportation"
+    ],
+    "keywords": ["industrial visit", "field trip", "tour", "bus", "transport"],
+    "answer": "Sample campus policy: Yes, the Transport Office allocates college buses for faculty-accompanied industrial visits, field surveys, and approved inter-college academic or sports team travel."
+  },
+  {
+    "id": "sup-13",
+    "category": "Student Support",
+    "question": "Is student accident or health insurance coverage provided during the program?",
+    "variations": [
+      "Medical insurance policy for enrolled students",
+      "Does tuition include group student accident insurance?",
+      "Emergency hospitalization coverage"
+    ],
+    "keywords": ["insurance", "accident", "health coverage", "medical", "hospitalization"],
+    "answer": "Sample campus policy: Enrolled full-time students are typically covered under a group student accident and emergency hospitalization policy arranged annually through Student Welfare; claim procedures are available on the Health Center portal."
+  }
+]
+

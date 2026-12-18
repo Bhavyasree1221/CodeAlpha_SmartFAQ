@@ -1,0 +1,6 @@
+{
+  "name": "SmartFAQ – AI-Powered College FAQ Chatbot",
+  "description": "AI-powered college FAQ assistant using Natural NLP, TF-IDF vectorization, and cosine similarity to answer student queries across 10 campus categories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

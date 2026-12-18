@@ -1,0 +1,165 @@
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-body);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Deep navy atmospheric ambient canvas with electric blue, violet, cyan & subtle rose glow */
+.smartfaq-canvas {
+  background-color: #060918;
+  background-image:
+    radial-gradient(ellipse 70% 55% at 12% 8%, rgba(37, 99, 235, 0.18), transparent 65%),
+    radial-gradient(ellipse 55% 45% at 88% 12%, rgba(124, 58, 237, 0.16), transparent 65%),
+    radial-gradient(ellipse 50% 45% at 80% 88%, rgba(6, 182, 212, 0.12), transparent 65%),
+    radial-gradient(ellipse 40% 35% at 18% 90%, rgba(236, 72, 153, 0.08), transparent 65%);
+}
+
+/* Subtle glassmorphic surface */
+.glass-surface {
+  background: rgba(13, 19, 40, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(148, 163, 184, 0.13);
+}
+
+.glass-card {
+  background: rgba(18, 26, 54, 0.62);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.glass-card-interactive {
+  background: rgba(18, 26, 54, 0.6);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card-interactive:hover {
+  transform: translateY(-2px);
+  border-color: rgba(96, 165, 250, 0.38);
+  background: rgba(24, 35, 72, 0.76);
+}
+
+/* Primary electric blue -> violet gradient button */
+.gradient-action {
+  background: linear-gradient(135deg, #2563eb 0%, #7c3aed 58%, #06b6d4 115%);
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 160ms ease,
+    opacity 160ms ease;
+}
+
+.gradient-action:hover:not(:disabled) {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.gradient-action:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+/* Subtle gradient text accent */
+.gradient-heading {
+  background: linear-gradient(120deg, #f8fafc 15%, #93c5fd 55%, #c4b5fd 82%, #67e8f9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Custom sleek scrollbar */
+.smartfaq-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.smartfaq-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.smartfaq-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: 9999px;
+}
+
+.smartfaq-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.38);
+}
+
+/* Typing indicator dots (GPU-composited only) */
+@keyframes smartfaqBounce {
+  0%,
+  80%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  40% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+.typing-dot {
+  animation: smartfaqBounce 1.2s infinite ease-in-out;
+}
+
+.typing-dot:nth-child(2) {
+  animation-delay: 0.16s;
+}
+
+.typing-dot:nth-child(3) {
+  animation-delay: 0.32s;
+}
+
+/* Message entrance animation */
+@keyframes messageAppear {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.message-enter {
+  animation: messageAppear 200ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .typing-dot,
+  .message-enter {
+    animation: none;
+  }
+  .glass-card-interactive,
+  .gradient-action {
+    transition: none;
+  }
+}
